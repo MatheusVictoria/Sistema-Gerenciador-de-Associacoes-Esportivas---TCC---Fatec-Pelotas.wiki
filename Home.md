@@ -1,7 +1,5 @@
 ![logosenac](http://187.7.106.14:7963/uploads/grupo-projeto-de-desenvolvimento/app_buylist/b26773d2e2/logosenac.jpg)
 
-![Faculdade de Tecnologia Senac Pelotas](https://lh3.googleusercontent.com/-r3IGhJEcBgU/VtbZ82fMCCI/AAAAAAAAEOw/ycJU7GZSVbE/s912-Ic42/logo.png)
-
 ## Integrantes do Projeto
 #### Matheus Fuhrmann Stigger - matheustigger@outlook.com
 #### Matheus Silva Victoria - matheussvictoria2@gmail.com
