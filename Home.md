@@ -21,4 +21,4 @@
 * [Requisitos]()
 * [Diagrama ER]()
 * [Cronograma]()
-* [Tecnologias Utilizadas]()
+* [Tecnologias Utilizadas](https://github.com/MatheusVictoria/Trabalho-de-Conclusao-de-Curso-Fatec-Pelotas/wiki/Tecnologias-utilizadas)
