@@ -17,9 +17,8 @@
 *********************************
 
 ## Projeto
-* [Proposta](http://187.7.106.14:7963/anonymous/easy-point/wikis/proposta)
-* [Requisitos](http://187.7.106.14:7963/anonymous/easy-point/wikis/requisitos)
-* [Diagrama ER](http://187.7.106.14:7963/anonymous/easy-point/wikis/diagrama)
-* [Cronograma](http://187.7.106.14:7963/anonymous/easy-point/wikis/cronograma)
-* [Tecnologias Utilizadas](http://187.7.106.14:7963/anonymous/easy-point/wikis/tecnologias)
-* [Tarefas realizadas](http://187.7.106.14:7963/anonymous/easy-point/wikis/tarefas)
+* [Proposta]()
+* [Requisitos]()
+* [Diagrama ER]()
+* [Cronograma]()
+* [Tecnologias Utilizadas]()
