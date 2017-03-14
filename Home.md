@@ -17,7 +17,7 @@
 *********************************
 
 ## Projeto
-* [Proposta]()
+* [Proposta](https://github.com/MatheusVictoria/Trabalho-de-Conclusao-de-Curso-Fatec-Pelotas/wiki/Proposta)
 * [Requisitos]()
 * [Diagrama ER]()
 * [Cronograma]()
