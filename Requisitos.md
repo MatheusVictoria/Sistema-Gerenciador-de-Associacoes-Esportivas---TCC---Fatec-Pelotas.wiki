@@ -1,5 +1,27 @@
 ## Técnicas Utilizadas
 
++ Reunião com o cliente
++ Brainstorm
+
 ## Requisitos Funcionais
 
++ [RF 001] Cadastrar Alunos
++ [RF002] Cadastrar Professores
++ [RF003] Cadastrar Modalidade
++ [RF004] Controlar o acesso dos usuários
++ [RF 005] Gerar relatório de pagamento de todos os alunos com o total
++ [RF 006] Gerar relatório de pagamento de alunos por professor
++ [RF007] Gerar gráficos de pagamento por centro de treinamento
++ [RF 008] Gerar gráficos de pagamento mensal com todos os centros de treinamento
++ [RF 009] Listar alunos 
++ [RF 010] Filtrar por pagamento 
++ [RF 011] Filtrar por grau
++ [RF 012] Filtrar por centro de treinamento
+
 ## Requisitos não Funcionais
+
++ [RNF 001] O sistema deve salvar o log de cada usuário com data/hora e alteração feita
++ [RNF 002] O sistema deve ser Web
++ [RNF 003] O sistema deve rodar na versão mais recente dos navegadores mais populares
++ [RNF 004] O sistema deve ter layout responsivo
++ [RNF 005] O sistema deve permitir que as mensalidades sejam vistas somente pelo professor direto do aluno e o presidente da associação.
