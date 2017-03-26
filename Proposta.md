@@ -9,7 +9,7 @@ Desenvolver um site com área administrativa, para divulgação de eventos e aux
 
 ## Objetivos Específicos
 
-+ Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários
+ Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários
 + Aprofundar os conhecimentos sobre a linguagem de programação PHP
 + Estudar o Framework Codigniter
 + Estudar o Framework Bootstrap
