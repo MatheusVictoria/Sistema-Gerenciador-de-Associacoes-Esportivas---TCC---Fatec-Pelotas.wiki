@@ -2,5 +2,5 @@
 * CodeIgniter
 * Bootstrap
 * MySQL
-* API Correios (Consulta de CEP)
+* API Correios (Consulta por CEP)
 * API Google Maps.
