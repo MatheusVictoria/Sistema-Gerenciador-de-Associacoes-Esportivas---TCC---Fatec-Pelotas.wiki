@@ -9,14 +9,14 @@
 + [RF002] Cadastrar Professores
 + [RF003] Cadastrar Modalidade
 + [RF004] Controlar o acesso dos usuários
-+ [RF 005] Gerar relatório de pagamento de todos os alunos com o total
++ [RF 005] Gerar relatório de pagamento de todos os alunos
 + [RF 006] Gerar relatório de pagamento de alunos por professor
 + [RF007] Gerar gráficos de pagamento por centro de treinamento
 + [RF 008] Gerar gráficos de pagamento mensal com todos os centros de treinamento
 + [RF 009] Listar alunos 
-+ [RF 010] Filtrar por pagamento 
-+ [RF 011] Filtrar por grau
-+ [RF 012] Filtrar por centro de treinamento
++ [RF 010] Permitir pesquisas com filtro por pagamento 
++ [RF 011] Permitir pesquisa com filtro por graduação dos alunos
++ [RF 012] Permitir pesquisa com filtro por centro de treinamento
 
 ## Requisitos não Funcionais
 
