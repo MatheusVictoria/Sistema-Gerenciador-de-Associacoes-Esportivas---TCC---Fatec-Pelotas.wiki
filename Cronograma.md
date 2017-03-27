@@ -12,6 +12,7 @@
 | Desenvolver o sistema de geração de relatórios                   |     |     |     |     | X   | X   | X   |     |     |     |
 | Desenvolver o sistema de geração de gráficos                     |     |     |     |     | X   | X   | X   |     |     |     |
 | Desenvolver o sistema de controle de acesso dos usuários         |     |     |     |     |     | X   | X   | X   |     |     |
+| Escrever Relátorio                                               |     |     | X   | X   |     |     |     |     |     |     |
 | Escrever Artigo                                                  |     |     |     |     |     |     | X   | X   | X   |     |
 
 ### Legenda
