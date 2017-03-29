@@ -17,6 +17,7 @@
 + [RF 010] Permitir pesquisas com filtro por pagamento 
 + [RF 011] Permitir pesquisa com filtro por graduação dos alunos
 + [RF 012] Permitir pesquisa com filtro por centro de treinamento
++ [RF 013] Lançar o pagamento da mensalidade do aluno
 
 ## Requisitos não Funcionais
 
