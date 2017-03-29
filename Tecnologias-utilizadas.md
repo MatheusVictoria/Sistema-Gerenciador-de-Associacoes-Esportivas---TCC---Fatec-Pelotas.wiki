@@ -1,6 +1,7 @@
 ## Tecnologias Utilizadas
-* CodeIgniter
-* Bootstrap
+* PHP
+* Framework CodeIgniter
+* Framework Bootstrap
 * MySQL
 * API Correios (Consulta por CEP)
 * API Google Maps.
