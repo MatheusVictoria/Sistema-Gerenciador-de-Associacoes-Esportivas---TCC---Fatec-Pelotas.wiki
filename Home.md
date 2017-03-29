@@ -16,6 +16,100 @@
 
 *********************************
 
+## Motivação
+
+Ciente de que nos dias atuais as associações esportivas, por vezes, possuem mais de um centro de treinamento, o que potencializa a dificuldade de reunir e organizar as informações referentes a estes centros, pensou-se em desenvolver uma aplicação visando facilitar o acesso a estas informações de forma organizada e centralizada.
+
+*********************************
+
+## Objetivos Gerais
+
+Desenvolver um sistema de gerenciamento que contem um site, para divulgação de eventos e auxiliar no controle de pagamentos dos alunos.
+
+## Objetivos Específicos
+
+ Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários
+
++ Aprofundar os conhecimentos sobre a linguagem de programação PHP
++ Estudar o Framework Codigniter
++ Estudar o Framework Bootstrap
++ Estudar a API GoogleMaps 
++ Entender as necessidades do cliente
++ Levantar os requisitos funcionais e não funcionais
++ Desenvolver o diagrama ER
++ Desenvolver a área administrativa
++ Desenvolver o sistema de geração de relatórios
++ Desenvolver o sistema de geração de gráficos
++ Desenvolver o sistema de controle de acesso dos usuários
+
+*********************************
+
+## Levantamento de Requisitos
+
+### Técnicas Utilizadas
+
++ Reunião com o cliente
++ Brainstorm
+
+### Requisitos Funcionais
+
++ [RF 001] Cadastrar Alunos
++ [RF 002] Cadastrar Professores
++ [RF 003] Cadastrar Modalidade
++ [RF 004] Controlar o acesso dos usuários
++ [RF 005] Gerar relatório de pagamento de todos os alunos
++ [RF 006] Gerar relatório de pagamento de alunos por professor
++ [RF 007] Gerar gráficos de pagamento por centro de treinamento
++ [RF 008] Gerar gráficos de pagamento mensal com todos os centros de treinamento
++ [RF 009] Listar alunos 
++ [RF 010] Permitir pesquisas com filtro por pagamento 
++ [RF 011] Permitir pesquisa com filtro por graduação dos alunos
++ [RF 012] Permitir pesquisa com filtro por centro de treinamento
++ [RF 013] Lançar o pagamento da mensalidade do aluno
+
+### Requisitos não Funcionais
+
++ [RNF 001] O sistema deve salvar o log de cada usuário com data/hora e alteração feita
++ [RNF 002] O sistema deve ser Web
++ [RNF 003] O sistema deve rodar na versão mais recente dos navegadores mais populares
++ [RNF 004] O sistema deve ter layout responsivo
++ [RNF 005] O sistema deve permitir que as mensalidades sejam vistas somente pelo professor direto do aluno e o presidente da associação.
+
+*********************************
+
+## Cronograma
+|                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
+|------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|:---:|
+| Aprofundar os conhecimentos sobre a linguagem de programação PHP | X   | X   | X   | X   | X   | X   |     |     |     |     |
+| Estudar o Framework Codigniter                                   | X   | X   | X   | X   | X   | X   | X   | X   |     |     |
+| Estudar o Framework Bootstrap                                    | X   | X   |     |     |     |     |     |     |     |     |
+| Estudar a API GoogleMaps                                         |     |     | X   | X   | X   | X   |     |     |     |     |
+| Entender as necessidades do cliente                              | X   |     |     |     |     |     |     |     |     |     |
+| Levantar os requisitos funcionais e não funcionais               | X   | X   |     |     |     |     |     |     |     |     |
+| Desenvolver o diagrama ER                                        | X   | X   | X   |     |     |     |     |     |     |     |
+| Desenvolver o CRUD da área administrativa                        | X   | X   | X   | X   |     |     |     |     |     |     |
+| Desenvolver o sistema de geração de relatórios                   |     |     |     |     | X   | X   | X   |     |     |     |
+| Desenvolver o sistema de geração de gráficos                     |     |     |     |     | X   | X   | X   |     |     |     |
+| Desenvolver o sistema de controle de acesso dos usuários         |     |     |     |     |     | X   | X   | X   |     |     |
+| Escrever Relátorio                                               |     |     | X   | X   |     |     |     |     |     |     |
+| Escrever Artigo                                                  |     |     |     |     |     |     | X   | X   | X   |     |
+
+### Legenda
++ X - A fazer
++ R - Realizado
++ A - Andamento
+
+*********************************
+
+## Tecnologias Utilizadas
+
+* PHP
+* Framework CodeIgniter
+* Framework Bootstrap
+* MySQL
+* API Correios (Consulta por CEP)
+* API Google Maps.
+
 ## Projeto
 * [Proposta](https://github.com/MatheusVictoria/Trabalho-de-Conclusao-de-Curso-Fatec-Pelotas/wiki/Proposta)
 * [Requisitos](https://github.com/MatheusVictoria/Trabalho-de-Conclusao-de-Curso-Fatec-Pelotas/wiki/Requisitos)
