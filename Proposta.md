@@ -5,7 +5,7 @@ Ciente de que nos dias atuais as associações esportivas, por vezes, possuem ma
 
 ## Objetivos Gerais
 
-Desenvolver um site com área administrativa, para divulgação de eventos e auxiliar no controle de pagamentos dos alunos.
+Desenvolver um sistema de gerenciamento que contem um site, para divulgação de eventos e auxiliar no controle de pagamentos dos alunos.
 
 ## Objetivos Específicos
 
@@ -17,7 +17,7 @@ Desenvolver um site com área administrativa, para divulgação de eventos e aux
 + Entender as necessidades do cliente
 + Levantar os requisitos funcionais e não funcionais
 + Desenvolver o diagrama ER
-+ Desenvolver o CRUD da área administrativa
++ Desenvolver a área administrativa
 + Desenvolver o sistema de geração de relatórios
 + Desenvolver o sistema de geração de gráficos
 + Desenvolver o sistema de controle de acesso dos usuários
