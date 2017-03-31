@@ -24,7 +24,7 @@ Ciente de que nos dias atuais as associações esportivas, por vezes, possuem ma
 
 ## Objetivos Gerais
 
-Desenvolver um sistema web que permita o gerenciamento e divulgação de eventos com intuito de auxiliar no controle de pagamentos dos alunos.
+Desenvolver um sistema web que permita o gerenciamento e divulgação de eventos com intuito de auxiliar o controle de pagamentos dos alunos.
 
 ## Objetivos Específicos
 
