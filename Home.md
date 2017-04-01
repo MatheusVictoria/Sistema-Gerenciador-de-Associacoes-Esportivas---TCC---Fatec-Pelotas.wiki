@@ -94,9 +94,9 @@ A seguir serão apresentados os requisitos não funcionais:
 | Escrever Artigo                                                  |     |     |     |     |     |     | X   | X   | X   |     |
 
 ### Legenda
-X - A fazer
-R - Realizado
-A - Andamento
++ X - A fazer
++ R - Realizado
++ A - Andamento
 
 *********************************
 
