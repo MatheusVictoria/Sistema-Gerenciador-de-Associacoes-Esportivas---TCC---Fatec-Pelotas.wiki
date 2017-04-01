@@ -16,7 +16,7 @@
 
 *********************************
 
-## Motivação
+## Motivação / Justificativa
 
 Ciente de que nos dias atuais as associações esportivas, por vezes, possuem mais de um centro de treinamento, o que potencializa a dificuldade de reunir e organizar as informações referentes a estes centros, pensou-se em desenvolver uma aplicação visando facilitar o acesso a estas informações de forma organizada e centralizada.
 
@@ -45,14 +45,13 @@ Desenvolver um sistema web que permita o gerenciamento e divulgação de eventos
 *********************************
 
 ## Levantamento de Requisitos
-
-### Técnicas Utilizadas
-
+As técnicas usadas no levantamento de requisitos foram:
 + Reunião com o cliente
 + Brainstorm
++ Análise de sistemas existentes
 
 ### Requisitos Funcionais
-
+A seguir serão apresentados os requisitos funcionais:
 + [RF 001] Cadastrar Alunos
 + [RF 002] Cadastrar Professores
 + [RF 003] Cadastrar Modalidade
@@ -68,7 +67,7 @@ Desenvolver um sistema web que permita o gerenciamento e divulgação de eventos
 + [RF 013] Lançar o pagamento da mensalidade do aluno
 
 ### Requisitos não Funcionais
-
+A seguir serão apresentados os requisitos não funcionais:
 + [RNF 001] O sistema deve salvar o log de cada usuário com data/hora e alteração feita
 + [RNF 002] O sistema deve ser Web
 + [RNF 003] O sistema deve rodar na versão mais recente dos navegadores mais populares
