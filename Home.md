@@ -83,7 +83,7 @@ A seguir serão apresentados os requisitos não funcionais:
 | Estudar o Framework Codigniter                                   | A   | X   | X   | X   | X   | X   | X   | X   |     |     |
 | Estudar o Framework Bootstrap                                    | A   | X   |     |     |     |     |     |     |     |     |
 | Estudar a API GoogleMaps                                         |     |     | X   | X   | X   | X   |     |     |     |     |
-| Entender as necessidades do cliente                              | A  |     |     |     |     |     |     |     |     |     |
+| Entender as necessidades do cliente                              | A  | X   |     |     |     |     |     |     |     |     |
 | Levantar os requisitos funcionais e não funcionais               | A   | X   |     |     |     |     |     |     |     |     |
 | Desenvolver o diagrama ER                                        |    | X   | X   |     |     |     |     |     |     |     |
 | Desenvolver o CRUD da área administrativa                        |    | X   | X   | X   |     |     |     |     |     |     |
