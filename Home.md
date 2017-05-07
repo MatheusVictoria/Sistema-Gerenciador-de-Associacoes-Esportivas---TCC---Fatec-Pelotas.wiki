@@ -37,6 +37,7 @@ Desenvolver um sistema web que permita o gerenciamento e divulgação de eventos
 + Entender as necessidades do cliente
 + Levantar os requisitos funcionais e não funcionais
 + Desenvolver o diagrama ER
++ Desenvolver a área de visitantes (site)
 + Desenvolver a área administrativa
 + Desenvolver o sistema de geração de relatórios
 + Desenvolver o sistema de geração de gráficos
