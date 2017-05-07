@@ -18,6 +18,7 @@ Desenvolver um sistema de gerenciamento que contem um site, para divulgação de
 + Levantar os requisitos funcionais e não funcionais
 + Desenvolver o diagrama ER
 + Desenvolver a área administrativa
++ Desenvolver a área de visitantes (site)
 + Desenvolver o sistema de geração de relatórios
 + Desenvolver o sistema de geração de gráficos
 + Desenvolver o sistema de controle de acesso dos usuários
