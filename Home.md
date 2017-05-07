@@ -65,6 +65,10 @@ A seguir serão apresentados os requisitos funcionais:
 + [RF 011] Permitir pesquisa com filtro por graduação dos alunos
 + [RF 012] Permitir pesquisa com filtro por centro de treinamento
 + [RF 013] Lançar o pagamento da mensalidade do aluno
++ [RF 014] Permitir registrar eventos participados
++ [RF 015] Lançar presença dos alunos
++ [RF 016] Registrar histórico de aulas
++ [RF 017] Registrar histórico médico dos alunos
 
 ### Requisitos não Funcionais
 A seguir serão apresentados os requisitos não funcionais:
@@ -79,18 +83,22 @@ A seguir serão apresentados os requisitos não funcionais:
 ## Cronograma
 |                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|:---:|
-| Aprofundar os conhecimentos sobre a linguagem de programação PHP | A   | X   | X   | X   | X   | X   |     |     |     |     |
-| Estudar o Framework Codigniter                                   | A   | X   | X   | X   | X   | X   | X   | X   |     |     |
-| Estudar o Framework Bootstrap                                    | A   | X   |     |     |     |     |     |     |     |     |
-| Estudar a API GoogleMaps                                         |     |     | X   | X   | X   | X   |     |     |     |     |
-| Entender as necessidades do cliente                              | A  | X   |     |     |     |     |     |     |     |     |
-| Levantar os requisitos funcionais e não funcionais               | A   | X   |     |     |     |     |     |     |     |     |
-| Desenvolver o diagrama ER                                        |    | X   | X   |     |     |     |     |     |     |     |
-| Desenvolver o CRUD da área administrativa                        |    | X   | X   | X   |     |     |     |     |     |     |
+| Aprofundar os conhecimentos sobre a linguagem de programação PHP | R  | R    | A   | X   | X   | X   |     |     |     |     |
+| Estudar o Framework Codigniter                                   | R   | R   | A   | X   | X   | X   | X   | X   |     |     |
+| Estudar o Framework Bootstrap                                    | R   | A   |     |     |     |     |     |     |     |     |
+| Estudar a API GoogleMaps                                         |     |     | A   | X   | X   | X   |     |     |     |     |
+| Entender as necessidades do cliente                              | R   |     |     |     |     |     |     |     |     |     |
+| Levantar os requisitos funcionais e não funcionais               | R   | A   |     |     |     |     |     |     |     |     |
+| Desenvolver o diagrama ER                                        | R   | R   | A   |     |     |     |     |     |     |     |
+| Desenvolver o CRUD da área administrativa                        | A   | A   | A   | X   |     |     |     |     |     |     |
+| Desenvolver o sistema de controle de frequência                  |     |     |     | X   | X   |     |     |     |     |     |
+| Desenvolver sistema  de histórico de aula                        |     |     |     | X   | X   |     |     |     |     |     |
+| Desenvolver área de histórico de alunos                          |     |     |     | X   | X   |     |     |     |     |     |
+| Desenvolver área de visitantes (site)                            |     |     |     |     | X   | X   |     |     |     |     |
 | Desenvolver o sistema de geração de relatórios                   |     |     |     |     | X   | X   | X   |     |     |     |
 | Desenvolver o sistema de geração de gráficos                     |     |     |     |     | X   | X   | X   |     |     |     |
 | Desenvolver o sistema de controle de acesso dos usuários         |     |     |     |     |     | X   | X   | X   |     |     |
-| Escrever Relátorio                                               |     |     | X   | X   |     |     |     |     |     |     |
+| Escrever Relatório                                               |     |     | X   | X   |     |     |     |     |     |     |
 | Escrever Artigo                                                  |     |     |     |     |     |     | X   | X   | X   |     |
 
 ### Legenda
