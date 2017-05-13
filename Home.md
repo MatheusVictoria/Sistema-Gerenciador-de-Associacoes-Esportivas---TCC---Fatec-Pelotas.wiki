@@ -84,7 +84,7 @@ A seguir serão apresentados os requisitos não funcionais:
 ## Diagrama ER
 Abaixo vemos a imagem do diagrama Entidade Relacionamento referente ao banco de dados do projeto.
 
-![](https://raw.githubusercontent.com/MatheusVictoria/imagens/c6abac277bf19458529c22a64e60225ea0daa8b8/DB_imagem.png)
+![](https://raw.githubusercontent.com/MatheusVictoria/imagens/680dc9f8e187ec5e3b94e82935b447dd27615dda/DB_imagem.png)
 
 *********************************
 
