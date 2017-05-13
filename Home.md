@@ -66,7 +66,7 @@ A seguir serão apresentados os requisitos funcionais:
 + [RF 011] Permitir pesquisa com filtro por graduação dos alunos
 + [RF 012] Permitir pesquisa com filtro por centro de treinamento
 + [RF 013] Lançar o pagamento da mensalidade do aluno
-+ [RF 014] Permitir registrar eventos participados
++ [RF 014] Registrar eventos participados
 + [RF 015] Lançar presença dos alunos
 + [RF 016] Registrar histórico de aulas
 + [RF 017] Registrar histórico médico dos alunos
@@ -77,7 +77,7 @@ A seguir serão apresentados os requisitos não funcionais:
 + [RNF 002] O sistema deve ser Web
 + [RNF 003] O sistema deve rodar na versão mais recente dos navegadores mais populares
 + [RNF 004] O sistema deve ter layout responsivo
-+ [RNF 005] O sistema deve permitir que as mensalidades sejam vistas somente pelo professor direto do aluno e o presidente da associação.
++ [RNF 005] O sistema deve permitir que as mensalidades sejam vistas somente pelos professor direto do aluno e o presidente da associação.
 
 *********************************
 
@@ -99,6 +99,23 @@ Abaixo vemos a imagem do diagrama Entidade Relacionamento referente ao banco de 
 
 *********************************
 
+## Considerações da Banca Anterior
+
+A seguir temos a tabela contendo as considerações e status das ações tomadas.
+
+| **Professor** |                                                **Considerações**                                                |                                        **Status**                                       |
+|:---------:|:-------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------:|
+|  Angelo   |                                        Criar nome para o Sistema                                        | Criado um nome provisório                                                           |
+|  Angelo   |                                              vai implantar?                                             | Em análise                                                                          |
+|   Angelo  |                           Como assim "O Professor vê as mensalidades"? RNF 005                          | Em análise (cogitando não focar somente no professor mas no centro de treinamento)  |
+|   Angelo  |                                      Onde estão os eventos nos RF?                                      | Feito                                                                               |
+|   Angelo  |                                    Cronograma depois das tecnologias?                                   | Feito                                                                               |
+|   Angelo  |                                         Quem serão os usuários?                                         | Professores e  funcionários, dependendo da estrutura da associação                  |
+|   Angelo  |                                        Onde está a complexidade?                                        | Buscando novos recursos (Controle de frequência, Histórico médico dos aluno e etc.) |
+|   Angelo  |                                         Controle de frequência.                                         | Feito                                                                               |
+|   Carlos  | Ver como exemplo sistema e o que existe na Gracie Academy (Universidade - Kids - Diet - WomanEmpowered) | Em análise                                                  
+
+*********************************
 ## Cronograma
 |                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|:---:|
