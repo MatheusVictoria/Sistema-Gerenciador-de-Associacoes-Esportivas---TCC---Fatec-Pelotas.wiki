@@ -77,7 +77,7 @@ A seguir serão apresentados os requisitos não funcionais:
 + [RNF 002] O sistema deve ser Web
 + [RNF 003] O sistema deve rodar na versão mais recente dos navegadores mais populares
 + [RNF 004] O sistema deve ter layout responsivo
-+ [RNF 005] O sistema deve permitir que as mensalidades sejam vistas somente pelos professor direto do aluno e o presidente da associação.
++ [RNF 005] O sistema deve permitir que as mensalidades sejam vistas somente pelos usuários com autorizados de cada região.
 
 *********************************
 
@@ -96,6 +96,13 @@ Abaixo vemos a imagem do diagrama Entidade Relacionamento referente ao banco de 
 * MySQL
 * API Correios (Consulta por CEP)
 * API Google Maps.
+
+## Ferramentas Utilizadas
+
+* IDE NetBeans
+* MySQL WorKbench
+* WampServer
+
 
 *********************************
 
