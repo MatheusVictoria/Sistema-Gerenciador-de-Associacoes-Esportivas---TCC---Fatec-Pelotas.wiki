@@ -2,6 +2,7 @@
 
 + Reunião com o cliente
 + Brainstorm
++ Análise de sistemas existentes
 
 ## Requisitos Funcionais
 
@@ -29,4 +30,4 @@
 + [RNF 002] O sistema deve ser Web
 + [RNF 003] O sistema deve rodar na versão mais recente dos navegadores mais populares
 + [RNF 004] O sistema deve ter layout responsivo
-+ [RNF 005] O sistema deve permitir que as mensalidades sejam vistas somente pelo professor direto do aluno e o presidente da associação.
++ [RNF 005] O sistema deve permitir que as mensalidades sejam vistas somente pelos usuários autorizados de cada região.
