@@ -91,7 +91,11 @@ Abaixo vemos a imagem do diagrama Entidade Relacionamento referente ao banco de 
 ## Tecnologias Utilizadas
 
 * PHP
-* Framework CodeIgniter
+* Framework CodeIgniter: 
+  O CodeIgniter é um _framework_ PHP _open source_, mantido no momento pelo _British Columbia Institute of Technology_, desenvolvido sobre a arquitetura MVC (Model, View, Control).
+  Segundo [Lamin 2017] com o CI, é possível desenvolver sites, APIs e sistemas das mais diversas complexidades, tudo de forma otimizada, organizada e rápida. Suas bibliotecas nativas facilitam ainda mais o processo de desenvolvimento, e ainda permitem ser estendidas	para que o funcionamento se adapte à necessidade de cada projeto.
+ Devido ao seu código ser aberto além da instituição responsável, existem muitas comunidades ao redor do mundo que dão suporte ao CI, o que proporciona uma melhor manutenção e eficiência, e facilitando a busca por informações junto com sua robusta documentação encontrada no site oficial do _framework_(https://codeigniter.com/user_guide).  
+
 * Framework Bootstrap
 * MySQL
 * API Correios (Consulta por CEP)
