@@ -92,15 +92,15 @@ Abaixo vemos a imagem do diagrama Entidade Relacionamento referente ao banco de 
 
 * PHP
 * Framework CodeIgniter: 
-  O CodeIgniter é um _framework_ PHP _open source_, mantido no momento pelo _British Columbia Institute of Technology_, desenvolvido sobre a arquitetura MVC (Model, View, Control).
+  <p>O CodeIgniter é um _framework_ PHP _open source_, mantido no momento pelo _British Columbia Institute of Technology_, desenvolvido sobre a arquitetura MVC (Model, View, Control).
   Segundo [Lamin 2017] com o CI, é possível desenvolver sites, APIs e sistemas das mais diversas complexidades, tudo de forma otimizada, organizada e rápida. Suas bibliotecas nativas facilitam ainda mais o processo de desenvolvimento, e ainda permitem ser estendidas	para que o funcionamento se adapte à necessidade de cada projeto.
-  Devido ao seu código ser aberto além da instituição responsável, existem muitas comunidades ao redor do mundo que dão suporte ao CI, o que proporciona uma melhor manutenção e eficiência, e facilitando a busca por informações junto com sua robusta documentação encontrada no site oficial do _framework_(https://codeigniter.com/user_guide).  
+  Devido ao seu código ser aberto além da instituição responsável, existem muitas comunidades ao redor do mundo que dão suporte ao CI, o que proporciona uma melhor manutenção e eficiência, e facilitando a busca por informações junto com sua robusta documentação encontrada no site oficial do _framework_(https://codeigniter.com/user_guide).<p>  
 
 * Framework Bootstrap
-  Este framework CSS(_Cascading Style Sheets_), criado por Mark Otto e Jacob Thornto, foi lançado na _Twitter Hackweek_ que ocorreu na semana de 22 a 29 de outubro de 2011. Conforme [Silva 2015] o Bootstrap é o mais popular framework JavaScript, HTML e CSS para desenvolvimento de sites e aplicações web responsivas e alinhadas com a filosofia mobile first. Torna o desenvolvimento front-end muito mais rápido e fácil. Indicado para desenvolvedores de todos os níveis de conhecimento, dispositivos de todos os tipos e projetos de todos os tamanhos.
+  <p>Este framework CSS(_Cascading Style Sheets_), criado por Mark Otto e Jacob Thornto, foi lançado na _Twitter Hackweek_ que ocorreu na semana de 22 a 29 de outubro de 2011. Conforme [Silva 2015] o Bootstrap é o mais popular framework JavaScript, HTML e CSS para desenvolvimento de sites e aplicações web responsivas e alinhadas com a filosofia mobile first. Torna o desenvolvimento front-end muito mais rápido e fácil. Indicado para desenvolvedores de todos os níveis de conhecimento, dispositivos de todos os tipos e projetos de todos os tamanhos. Mais informações sobre o Bootstrap podem ser encontradas em seu site oficial em inglês (http://getbootstrap.com/)<p>
   
 * MySQL
-  O MySql é um Sistema Gerenciador de Banco de dados (SGBD) gratuito mantido atualmente pela Oracle, usando a linguagem Sql como interface.
+  <p>O MySql é um Sistema Gerenciador de Banco de dados (SGBD) gratuito mantido atualmente pela Oracle, usando a linguagem Sql como interface.<p>
 
 * API Correios (Consulta por CEP)
 * API Google Maps.
