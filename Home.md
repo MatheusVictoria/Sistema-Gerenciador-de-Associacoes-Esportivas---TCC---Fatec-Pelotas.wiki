@@ -84,7 +84,7 @@ A seguir serão apresentados os requisitos não funcionais:
 ## Diagrama ER
 Abaixo vemos a imagem do diagrama Entidade Relacionamento referente ao banco de dados do projeto.
 
-![](https://raw.githubusercontent.com/MatheusVictoria/imagens/680dc9f8e187ec5e3b94e82935b447dd27615dda/DB_imagem.png)
+![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/Bd_tcc.png)
 
 *********************************
 
@@ -103,15 +103,11 @@ Abaixo vemos a imagem do diagrama Entidade Relacionamento referente ao banco de 
 * MySQL:
   <p>O MySql é um Sistema Gerenciador de Banco de dados (SGBD) gratuito mantido atualmente pela Oracle, usando a linguagem Sql como interface.<p>
 
-* API Correios (Consulta por CEP)
-* API Google Maps.
+* API The Postmon (Consulta por CEP):
+  <p>Foi utilizada API The Postmon  de consulta por cep, para facilitar o preenchimento de todos os cadastros que contem endereço. As informações referentes podem ser encontradas no endereço eletrônico http://postmon.com.br/. <p>
 
-## Ferramentas Utilizadas
-
-* IDE NetBeans
-* MySQL WorKbench
-* WampServer
-
+* API Google Maps:
+  <p> Conforme [Google 2017] as APIs do Google Maps fornecem ao seu aplicativo um acesso total ao banco de dados mundial do Google com mais de 100 milhões de listagens de negócios e pontos de interesse. Sendo utilizado no site para auxiliar o visitante na localização dos centros de treinamento mais próximo, mais informações no site https://enterprise.google.com/intl/en_uk/maps/.<p>
 
 *********************************
 
