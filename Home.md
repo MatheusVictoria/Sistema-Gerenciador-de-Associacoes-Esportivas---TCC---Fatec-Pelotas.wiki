@@ -91,7 +91,8 @@ Abaixo vemos a imagem do diagrama Entidade Relacionamento referente ao banco de 
 ## Tecnologias Utilizadas
 
 * PHP : 
- 
+  <p>Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP (Personal Home Page) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo. Segundo [Niederauer 2013] a quantidade, diversidade e qualidade de seus recursos, assim como a facilidade de utilização, foram os principais fatores que alavancaram seu uso em grande escala. Pode-se encontrar a documentação na pagina oficial do PHP (http://php.net/docs.php).<p>
+
 * Framework CodeIgniter : 
   <p>O CodeIgniter é um framework PHP open source, mantido no momento pelo _British Columbia Institute of Technology, desenvolvido sobre a arquitetura MVC (Model, View, Control).
   Segundo [Lamin 2017] com o CI, é possível desenvolver sites, APIs e sistemas das mais diversas complexidades, tudo de forma otimizada, organizada e rápida. Suas bibliotecas nativas facilitam ainda mais o processo de desenvolvimento, e ainda permitem ser estendidas	para que o funcionamento se adapte à necessidade de cada projeto.
