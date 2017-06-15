@@ -80,8 +80,17 @@ A seguir serão apresentados os requisitos não funcionais:
 + [RNF 005] O sistema deve permitir que as mensalidades sejam vistas somente pelos usuários autorizados de cada região.
 
 *********************************
+## Projeto do Sistema
+A proposta do projeto é desenvolver um sistema com o intuito de centralizar as informações pertinentes da rotina do cliente.  
 
-## Diagrama ER
+### Analise de Sistemas Similares
+Para o desenvolvimento do sistema foram avaliados dois sistemas existentes no mercado.
+
+O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte das necessidades, ele é um sistema baseado em assinaturas, onde o cliente cria uma conta e paga uma mensalidade para utilizar o serviço. A desvantagem encontrada é que o aplicativo acaba sendo muito genérico, deixando seus módulos enrijecidos para poder atender todo o tipo de cliente. A vantagem do SGAE é que ele é focado em um cliente especifico, podendo ser atualizado de acordo com as necessidades deste.
+
+O segundo sistema analisado foi o IblackBelt, assim como o primeiro ele também é um software web que trabalha através de assinaturas, tendo manos módulos que o DojoWeb, porem ao fazer a assinatura sistema cria um site pré-definido permitindo ao cliente ter mais visibilidade na web. O site disponibilizado pelo SGAE é totalmente customizado para o cliente.
+
+### Diagrama ER
 Abaixo vemos a imagem do diagrama Entidade Relacionamento referente ao banco de dados do projeto.
 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/Bd_tcc.png)
