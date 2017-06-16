@@ -95,9 +95,7 @@ Abaixo vemos a imagem do diagrama Entidade Relacionamento referente ao banco de 
 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/Bd_tcc.png)
 
-*********************************
-
-## Tecnologias Utilizadas
+### Tecnologias Utilizadas
 
 * PHP : 
   <p>Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP (Personal Home Page) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo. Segundo [Niederauer 2013] a quantidade, diversidade e qualidade de seus recursos, assim como a facilidade de utilização, foram os principais fatores que alavancaram seu uso em grande escala. Pode-se encontrar a documentação na pagina oficial do PHP (http://php.net/docs.php).<p>
