@@ -103,7 +103,7 @@ Tipo: recebera os tipos de usuário do sistema.
 As tabelas patrocinador, evento e contato são exclusivas da área de visitantes (site), por isso não tem ligação com as tabelas que fazem parte do gerenciador.<p>
   
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/Bd_tcc.png)
-Figura 1 - Diagrama ER
+**Figura 1 - Diagrama ER**
 
 ### Tecnologias Utilizadas
 
