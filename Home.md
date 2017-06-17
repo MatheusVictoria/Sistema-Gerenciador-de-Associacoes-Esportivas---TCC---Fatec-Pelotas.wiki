@@ -91,9 +91,19 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 O segundo sistema analisado foi o IblackBelt, assim como o primeiro ele também é um software web que trabalha através de assinaturas, tendo manos módulos que o DojoWeb, porem ao fazer a assinatura sistema cria um site pré-definido permitindo ao cliente ter mais visibilidade na web. O site disponibilizado pelo SGAE é totalmente customizado para o cliente.
 
 ### Diagrama ER
-Abaixo vemos a imagem do diagrama Entidade Relacionamento referente ao banco de dados do projeto.
 
+<p>Na figura 1 abaixo vemos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas, a seguir temos uma lista das principais tabelas com um resumo de seu funcionamento.
+Mensalidade : armazena a data de vencimento, data de pagamento e o valor da mensalidade, através dela será gerado relatórios de andamento dos pagamento.
+Histórico de aula: recebera um resumo da aula, gravando a data e a turma.
+Presença: armazena o aluno, a turma e a data, sendo que o controle será feito pelo campo data, a partir de que aja registro de data o sistema entendera que o aluno estava presente.
+Histórico do aluno: recebera uma breve descrição de alguma ocorrência , gravando o tipo de lesão.
+Log: é nesta tabela que ficarão salvas todas as movimentações feitas pelo usuário, por exemplo a alteração no cadastro de um aluno.
+Permissão: contem todos os tipos de permissões de cada tipo de usuário.
+Tipo: recebera os tipos de usuário do sistema.
+As tabelas patrocinador, evento e contato são exclusivas da área de visitantes (site), por isso não tem ligação com as tabelas que fazem parte do gerenciador.<p>
+  
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/Bd_tcc.png)
+Figura 1 - Diagrama ER
 
 ### Tecnologias Utilizadas
 
