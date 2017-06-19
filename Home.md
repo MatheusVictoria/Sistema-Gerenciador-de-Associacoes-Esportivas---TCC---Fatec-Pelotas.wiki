@@ -92,7 +92,7 @@ O segundo sistema analisado foi o IblackBelt, assim como o primeiro ele também 
 
 ### Diagrama ER
 
-<p>Na figura 1 abaixo vemos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas, a seguir temos uma lista das principais tabelas com um resumo de seu funcionamento.
+<p>Na Figura 1 abaixo vemos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas, a seguir temos uma lista das principais tabelas com um resumo de seu funcionamento.
 Mensalidade : armazena a data de vencimento, data de pagamento e o valor da mensalidade, através dela será gerado relatórios de andamento dos pagamento.
 Histórico de aula: recebera um resumo da aula, gravando a data e a turma.
 Presença: armazena o aluno, a turma e a data, sendo que o controle será feito pelo campo data, a partir de que aja registro de data o sistema entendera que o aluno estava presente.
