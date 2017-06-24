@@ -16,17 +16,19 @@
 
 *********************************
 
-## Motivação / Justificativa
+## 1 Motivação / Justificativa
 
 Ciente de que nos dias atuais as associações esportivas, por vezes, possuem mais de um centro de treinamento, o que potencializa a dificuldade de reunir e organizar as informações referentes a estes centros, pensou-se em desenvolver uma aplicação visando facilitar o acesso a estas informações de forma organizada e centralizada.
 
 *********************************
 
-## Objetivos Gerais
+## Objetivos
+
+### 2.1 Objetivos Gerais
 
 Desenvolver um sistema web que permita o gerenciamento e divulgação de eventos com intuito de auxiliar o controle de pagamentos dos alunos.
 
-## Objetivos Específicos
+###  2.2 Objetivos Específicos
 
  Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários.
 
@@ -45,13 +47,13 @@ Desenvolver um sistema web que permita o gerenciamento e divulgação de eventos
 
 *********************************
 
-## Levantamento de Requisitos
+## 3 Levantamento de Requisitos
 As técnicas usadas no levantamento de requisitos foram:
 + Reunião com o cliente
 + Brainstorm
 + Análise de sistemas existentes
 
-### Requisitos Funcionais
+### 3.1 Requisitos Funcionais
 A seguir serão apresentados os requisitos funcionais:
 + [RF 001] Cadastrar Alunos
 + [RF 002] Cadastrar Professores
@@ -71,7 +73,7 @@ A seguir serão apresentados os requisitos funcionais:
 + [RF 016] Registrar histórico de aulas
 + [RF 017] Registrar histórico médico dos alunos
 
-### Requisitos não Funcionais
+### 3.2 Requisitos não Funcionais
 A seguir serão apresentados os requisitos não funcionais:
 + [RNF 001] O sistema deve salvar o log de cada usuário com data/hora e alteração feita
 + [RNF 002] O sistema deve ser Web
@@ -80,17 +82,21 @@ A seguir serão apresentados os requisitos não funcionais:
 + [RNF 005] O sistema deve permitir que as mensalidades sejam vistas somente pelos usuários autorizados de cada região.
 
 *********************************
-## Projeto do Sistema
-A proposta do projeto é desenvolver um sistema com o intuito de centralizar as informações pertinentes da rotina do cliente.  
+## 4 Referencial Teórico
 
-### Analise de Sistemas Similares
+### 4.1 Analise de Sistemas Similares
 Para o desenvolvimento do sistema foram avaliados dois sistemas existentes no mercado.
 
 O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte das necessidades, ele é um sistema baseado em assinaturas, onde o cliente cria uma conta e paga uma mensalidade para utilizar o serviço. A desvantagem encontrada é que o aplicativo acaba sendo muito genérico, deixando seus módulos enrijecidos para poder atender todo o tipo de cliente. A vantagem do SGAE é que ele é focado em um cliente especifico, podendo ser atualizado de acordo com as necessidades deste.
 
 O segundo sistema analisado foi o IblackBelt, assim como o primeiro ele também é um software web que trabalha através de assinaturas, tendo manos módulos que o DojoWeb, porem ao fazer a assinatura sistema cria um site pré-definido permitindo ao cliente ter mais visibilidade na web. O site disponibilizado pelo SGAE é totalmente customizado para o cliente.
 
-### Diagrama ER
+*********************************
+
+## 5 Projeto do Sistema
+A proposta do projeto é desenvolver um sistema com o intuito de centralizar as informações pertinentes da rotina do cliente.  
+
+### 5.1 Diagrama ER
 
 <p>Na Figura 1 abaixo vemos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas, a seguir temos uma lista das principais tabelas com um resumo de seu funcionamento.
 Mensalidade : armazena a data de vencimento, data de pagamento e o valor da mensalidade, através dela será gerado relatórios de andamento dos pagamento.
@@ -105,6 +111,14 @@ As tabelas patrocinador, evento e contato são exclusivas da área de visitantes
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/Bd_tcc.png)
 **Figura 1 - Diagrama ER**
 
+### 5.2 Funcionalidades do Sistema 
+
+<p>
+Para exemplificar algumas das funcionalidades do sistema será apresentado a prototipagem das telas referentes a elas iniciando na Figura 2.
+<p>
+
+![]()
+Figura 2
 ### Tecnologias Utilizadas
 
 * PHP : 
