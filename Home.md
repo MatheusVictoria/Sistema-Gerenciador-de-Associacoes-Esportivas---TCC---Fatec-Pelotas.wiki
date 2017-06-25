@@ -141,7 +141,16 @@ Temos na Figura 4 o cadastro de usuários, onde serão incluídas o nome e a sen
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_usuario.jpg)
 Figura 4
 
-### 5.3 Tecnologias Utilizadas
+### 5.3 Diagrama de Casos de Uso
+<p>
+A seguir temos o diagrama de casos de uso, Figura 5, onde pode-se identificar quatro atores, onde o aluno tem somente a função de registrar a sua presença através do cartão onde se encontra o seu QRCode, o professor poderá faze o registro de histórico de aula, fazer registro de ocorrência de um aluno caso haja á necessidade e também registrar a presença do aluno caso ele não tenha seu código ainda, o administrador fará uso dos módulos de cadastro de aluno, cadastro de professores, cadastro de modalidades, cadastro de centro de treinamentos e gerar relatórios, o gerente por sua vez realizará todas as funções do administrador e será o responsável por cadastrar novos usuários e novos tipos de usuários caso venha a ser preciso.
+<p>
+
+![](https://raw.githubusercontent.com/MatheusVictoria/imagens/9f6d1a731797f414d089052dea092d16306169d8/diagrama%20de%20casos%20de%20uso.jpg)
+
+Figura 5
+
+### 5.4 Tecnologias Utilizadas
 
 * PHP : 
   <p>Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP (Personal Home Page) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo. Segundo [Niederauer 2013] a quantidade, diversidade e qualidade de seus recursos, assim como a facilidade de utilização, foram os principais fatores que alavancaram seu uso em grande escala. Pode-se encontrar a documentação na pagina oficial do PHP (http://php.net/docs.php).<p>
