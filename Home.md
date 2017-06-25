@@ -55,23 +55,25 @@ As técnicas usadas no levantamento de requisitos foram:
 
 ### 3.1 Requisitos Funcionais
 A seguir serão apresentados os requisitos funcionais:
-+ [RF 001] Cadastrar Alunos
-+ [RF 002] Cadastrar Professores
-+ [RF 003] Cadastrar Modalidade
-+ [RF 004] Controlar o acesso dos usuários
-+ [RF 005] Gerar relatório de pagamento de todos os alunos
-+ [RF 006] Gerar relatório de pagamento de alunos por professor
-+ [RF 007] Gerar gráficos de pagamento por centro de treinamento
-+ [RF 008] Gerar gráficos de pagamento mensal com todos os centros de treinamento
-+ [RF 009] Listar alunos 
-+ [RF 010] Permitir pesquisas com filtro por pagamento 
-+ [RF 011] Permitir pesquisa com filtro por graduação dos alunos
-+ [RF 012] Permitir pesquisa com filtro por centro de treinamento
-+ [RF 013] Lançar o pagamento da mensalidade do aluno
-+ [RF 014] Registrar eventos participados
-+ [RF 015] Lançar presença dos alunos
-+ [RF 016] Registrar histórico de aulas
-+ [RF 017] Registrar histórico médico dos alunos
++ [RF 001] Cadastrar alunos
++ [RF 002] Cadastrar professores
++ [RF 003] Cadastrar modalidade
++ [RF 004] Cadastrar usuários
++ [RF 005] Cadastrar tipo de usuários
++ [RF 006] Controlar o acesso dos usuários
++ [RF 007] Gerar relatório de pagamento de todos os alunos
++ [RF 008] Gerar relatório de pagamento de alunos por professor
++ [RF 009] Gerar gráficos de pagamento por centro de treinamento
++ [RF 010] Gerar gráficos de pagamento mensal com todos os centros de treinamento
++ [RF 011] Listar alunos 
++ [RF 012] Permitir pesquisas com filtro por pagamento 
++ [RF 013] Permitir pesquisa com filtro por graduação dos alunos
++ [RF 014] Permitir pesquisa com filtro por centro de treinamento
++ [RF 015] Lançar o pagamento da mensalidade do aluno
++ [RF 016] Registrar eventos participados
++ [RF 017] Lançar presença dos alunos
++ [RF 018] Registrar histórico de aulas
++ [RF 019] Registrar histórico médico dos alunos
 
 ### 3.2 Requisitos não Funcionais
 A seguir serão apresentados os requisitos não funcionais:
@@ -83,6 +85,7 @@ A seguir serão apresentados os requisitos não funcionais:
 
 *********************************
 ## 4. Referencial Teórico
+
 <p>A indústria esportiva tem tido um crescimento considerável nos últimos anos, segundo [Kansar 2013] "Prática esportiva representa 1,9% do Produto Interno Bruto (PIB) brasileiro", durante a reunião do Comitê da Cadeia Produtiva do Desporto.<p>
 <p>No ano de 2015 o IBGE (Instituto Brasileiro de Geografia e Estatística) fez uma pesquisa onde 61,3 milhões de pessoas de 15 anos ou mais de idade praticavam algum tipo de esporte ou atividade físicas. <p>
 <p>Junto aos fatos que mostram o crescimento da pratica esportiva e seus derivados, as associações esportivas foco deste trabalho, precisam não somente para acompanhar esse desenvolvimento, mas para ter um melhor atendimento a está demanda expandir seus espaços, como por vezes abrir filiais em outras cidades, trazendo a necessidade da utilização de sistemas de informação para poder organizar seus dados e agilizar nas tomadas de decisão.  <p> 
