@@ -16,13 +16,13 @@
 
 *********************************
 
-## 1 Motivação / Justificativa
+## 1. Motivação / Justificativa
 
 Ciente de que nos dias atuais as associações esportivas, por vezes, possuem mais de um centro de treinamento, o que potencializa a dificuldade de reunir e organizar as informações referentes a estes centros, pensou-se em desenvolver uma aplicação visando facilitar o acesso a estas informações de forma organizada e centralizada.
 
 *********************************
 
-## Objetivos
+## 2. Objetivos
 
 ### 2.1 Objetivos Gerais
 
@@ -47,7 +47,7 @@ Desenvolver um sistema web que permita o gerenciamento e divulgação de eventos
 
 *********************************
 
-## 3 Levantamento de Requisitos
+## 3. Levantamento de Requisitos
 As técnicas usadas no levantamento de requisitos foram:
 + Reunião com o cliente
 + Brainstorm
@@ -82,7 +82,10 @@ A seguir serão apresentados os requisitos não funcionais:
 + [RNF 005] O sistema deve permitir que as mensalidades sejam vistas somente pelos usuários autorizados de cada região.
 
 *********************************
-## 4 Referencial Teórico
+## 4. Referencial Teórico
+<p>A indústria esportiva tem tido um crescimento considerável nos últimos anos, segundo [Kansar 2013] "Prática esportiva representa 1,9% do Produto Interno Bruto (PIB) brasileiro", durante a reunião do Comitê da Cadeia Produtiva do Desporto.<p>
+<p>No ano de 2015 o IBGE (Instituto Brasileiro de Geografia e Estatística) fez uma pesquisa onde 61,3 milhões de pessoas de 15 anos ou mais de idade praticavam algum tipo de esporte ou atividade físicas. <p>
+<p>Junto aos fatos que mostram o crescimento da pratica esportiva e seus derivados, as associações esportivas foco deste trabalho, precisam não somente para acompanhar esse desenvolvimento, mas para ter um melhor atendimento a está demanda expandir seus espaços, como por vezes abrir filiais em outras cidades, trazendo a necessidade da utilização de sistemas de informação para poder organizar seus dados e agilizar nas tomadas de decisão.  <p> 
 
 ### 4.1 Analise de Sistemas Similares
 Para o desenvolvimento do sistema foram avaliados dois sistemas existentes no mercado.
@@ -93,7 +96,7 @@ O segundo sistema analisado foi o IblackBelt, assim como o primeiro ele também 
 
 *********************************
 
-## 5 Projeto do Sistema
+## 5. Projeto do Sistema
 A proposta do projeto é desenvolver um sistema com o intuito de centralizar as informações pertinentes da rotina do cliente.  
 
 ### 5.1 Diagrama ER
@@ -115,17 +118,33 @@ As tabelas patrocinador, evento e contato são exclusivas da área de visitantes
 
 <p>
 Para exemplificar algumas das funcionalidades do sistema será apresentado a prototipagem das telas referentes a elas iniciando na Figura 2.
+Conforme vemos na Figura 2, temos o cadastro de centro de treinamento onde são colocadas as principais informações sobre cada local.
 <p>
 
-![]()
+![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_ct.jpg)
 Figura 2
-### Tecnologias Utilizadas
+
+<p>
+Na Figura 3 temos a tela de lista de graduações onde temos uma tabela com a lista contendo as informações das graduações o ícone que direciona a tela para editar.
+<p>
+
+![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/lista_grad.jpg)
+Figura 3
+
+<p>
+Temos na Figura 4 o cadastro de usuários, onde serão incluídas o nome e a senha para acesso ao sistema, o tipo de usuário que fará o controle de acesso, ou seja, é através dele que o sistema saberá com quais módulos o usuário poderá interagir, e o campo ativo que será responsável por verificar se o usuário está sendo utilizado.
+<p>
+
+![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_usuario.jpg)
+Figura 4
+
+### 5.3 Tecnologias Utilizadas
 
 * PHP : 
   <p>Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP (Personal Home Page) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo. Segundo [Niederauer 2013] a quantidade, diversidade e qualidade de seus recursos, assim como a facilidade de utilização, foram os principais fatores que alavancaram seu uso em grande escala. Pode-se encontrar a documentação na pagina oficial do PHP (http://php.net/docs.php).<p>
 
 * Framework CodeIgniter : 
-  <p>O CodeIgniter é um framework PHP open source, mantido no momento pelo _British Columbia Institute of Technology, desenvolvido sobre a arquitetura MVC (Model, View, Control).
+  <p>O CodeIgniter é um framework PHP open source, mantido no momento pelo British Columbia Institute of Technology, desenvolvido sobre a arquitetura MVC (Model, View, Control).
   Segundo [Lamin 2017] com o CI, é possível desenvolver sites, APIs e sistemas das mais diversas complexidades, tudo de forma otimizada, organizada e rápida. Suas bibliotecas nativas facilitam ainda mais o processo de desenvolvimento, e ainda permitem ser estendidas	para que o funcionamento se adapte à necessidade de cada projeto.
   Devido ao seu código ser aberto além da instituição responsável, existem muitas comunidades ao redor do mundo que dão suporte ao CI, o que proporciona uma melhor manutenção e eficiência, e facilitando a busca por informações junto com sua robusta documentação encontrada no site oficial do framework(https://codeigniter.com/user_guide).<p>  
 
@@ -135,15 +154,41 @@ Figura 2
 * MySQL:
   <p>O MySql é um Sistema Gerenciador de Banco de dados (SGBD) gratuito mantido atualmente pela Oracle, usando a linguagem Sql como interface.<p>
 
-* API The Postmon (Consulta por CEP):
-  <p>Foi utilizada API The Postmon  de consulta por cep, para facilitar o preenchimento de todos os cadastros que contem endereço. As informações referentes podem ser encontradas no endereço eletrônico http://postmon.com.br/. <p>
+* API Republica Virtual (Consulta por CEP):
+  <p>Foi utilizada API Republica Virtual  de consulta por cep, para facilitar o preenchimento de todos os cadastros que contem endereço. As informações referentes podem ser encontradas no endereço eletrônico(http://www.republicavirtual.com.br/cep/index.php/). <p>
 
 * API Google Maps:
-  <p> Conforme [Google 2017] as APIs do Google Maps fornecem ao seu aplicativo um acesso total ao banco de dados mundial do Google com mais de 100 milhões de listagens de negócios e pontos de interesse. Sendo utilizado no site para auxiliar o visitante na localização dos centros de treinamento mais próximo, mais informações no site https://enterprise.google.com/intl/en_uk/maps/.<p>
+  <p> Conforme [Google 2017] as APIs do Google Maps fornecem ao seu aplicativo um acesso total ao banco de dados mundial do Google com mais de 100 milhões de listagens de negócios e pontos de interesse. Sendo utilizado no site para auxiliar o visitante na localização dos centros de treinamento mais próximo, mais informações no site(https://enterprise.google.com/intl/en_uk/maps).<p>
+
+### 5.4 Cronograma
+|                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
+|------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|:---:|
+| Aprofundar os conhecimentos sobre a linguagem de programação PHP | R  | R    | R   | A   | X   | X   |     |     |     |     |
+| Estudar o Framework Codigniter                                   | R   | R   | R   | A   | X   | X   | X   | X   |     |     |
+| Estudar o Framework Bootstrap                                    | R   | R   | R    | A    |     |     |     |     |     |     |
+| Estudar a API GoogleMaps                                         |     |     | A   | A   | X   | X   |     |     |     |     |
+| Entender as necessidades do cliente                              | R   |     |     |     |     |     |     |     |     |     |
+| Levantar os requisitos funcionais e não funcionais               | R   | R   |     |     |     |     |     |     |     |     |
+| Desenvolver o diagrama ER                                        | R   | R   | R   |     |     |     |     |     |     |     |
+| Desenvolver o CRUD da área administrativa                        | R   | R   | A   |A   | X    |     |     |     |     |     |
+| Desenvolver o sistema de controle de frequência                  |     |     |     |    | X   |  X   |     |     |     |     |
+| Desenvolver sistema  de histórico de aula                        |     |     |     |    | X   |  X   |     |     |     |     |
+| Desenvolver área de histórico de alunos                          |     |     |     |    | X   | X    |     |     |     |     |
+| Desenvolver área de visitantes (site)                            |     |     |     |     |    | X   |  X   |     |     |     |
+| Desenvolver o sistema de geração de relatórios                   |     |     |     |     | X   | X   | X   |     |     |     |
+| Desenvolver o sistema de geração de gráficos                     |     |     |     |     | X   | X   | X   |     |     |     |
+| Desenvolver o sistema de controle de acesso dos usuários         |     |     |     |     |     | X   | X   | X   |     |     |
+| Escrever Relatório                                               |     |     | R   | A   |     |     |     |     |     |     |
+| Escrever Artigo                                                  |     |     |     |     |     |     | X   | X   | X   |     |
+
+##### Legenda
++ X - A fazer
++ R - Realizado
++ A - Andamento
 
 *********************************
 
-## Considerações da Banca Anterior
+## 6. Considerações da Banca Anterior
 
 A seguir temos a tabela contendo as considerações e status das ações tomadas.
 
@@ -160,37 +205,35 @@ A seguir temos a tabela contendo as considerações e status das ações tomadas
 |   Carlos  | Ver como exemplo sistema e o que existe na Gracie Academy (Universidade - Kids - Diet - WomanEmpowered) | Em análise                                                  
 
 *********************************
-## Cronograma
-|                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
-|------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|:---:|
-| Aprofundar os conhecimentos sobre a linguagem de programação PHP | R  | R    | A   | X   | X   | X   |     |     |     |     |
-| Estudar o Framework Codigniter                                   | R   | R   | A   | X   | X   | X   | X   | X   |     |     |
-| Estudar o Framework Bootstrap                                    | R   | A   |     |     |     |     |     |     |     |     |
-| Estudar a API GoogleMaps                                         |     |     | A   | X   | X   | X   |     |     |     |     |
-| Entender as necessidades do cliente                              | R   |     |     |     |     |     |     |     |     |     |
-| Levantar os requisitos funcionais e não funcionais               | R   | A   |     |     |     |     |     |     |     |     |
-| Desenvolver o diagrama ER                                        | R   | R   | A   |     |     |     |     |     |     |     |
-| Desenvolver o CRUD da área administrativa                        | A   | A   | A   | X   | X    |     |     |     |     |     |
-| Desenvolver o sistema de controle de frequência                  |     |     |     | X   | X   |     |     |     |     |     |
-| Desenvolver sistema  de histórico de aula                        |     |     |     | X   | X   |     |     |     |     |     |
-| Desenvolver área de histórico de alunos                          |     |     |     | X   | X   |     |     |     |     |     |
-| Desenvolver área de visitantes (site)                            |     |     |     |     | X   | X   |     |     |     |     |
-| Desenvolver o sistema de geração de relatórios                   |     |     |     |     | X   | X   | X   |     |     |     |
-| Desenvolver o sistema de geração de gráficos                     |     |     |     |     | X   | X   | X   |     |     |     |
-| Desenvolver o sistema de controle de acesso dos usuários         |     |     |     |     |     | X   | X   | X   |     |     |
-| Escrever Relatório                                               |     |     | X   | X   |     |     |     |     |     |     |
-| Escrever Artigo                                                  |     |     |     |     |     |     | X   | X   | X   |     |
 
-### Legenda
-+ X - A fazer
-+ R - Realizado
-+ A - Andamento
 
-*********************************
+## 8. Referencias
+<p>IBGE(2015) Instituto Brasileiro de Geografia e Estatísticas. Disponível em : http://www.ibge.gov.br/home/presidencia/noticias/imprensa/ppts/00000029561305112017134017762895.pdf
+<p>Acesso em: 15/06/2017<p> <p>
 
-## Projeto
-* [Proposta](https://github.com/MatheusVictoria/Trabalho-de-Conclusao-de-Curso-Fatec-Pelotas/wiki/Proposta)
-* [Requisitos](https://github.com/MatheusVictoria/Trabalho-de-Conclusao-de-Curso-Fatec-Pelotas/wiki/Requisitos)
-* [Diagrama ER](https://github.com/MatheusVictoria/Trabalho-de-Conclusao-de-Curso-Fatec-Pelotas/wiki/Driagrama-ER)
-* [Cronograma](https://github.com/MatheusVictoria/Trabalho-de-Conclusao-de-Curso-Fatec-Pelotas/wiki/Cronograma)
-* [Tecnologias Utilizadas](https://github.com/MatheusVictoria/Trabalho-de-Conclusao-de-Curso-Fatec-Pelotas/wiki/Tecnologias-utilizadas)
+<p>Codeigniter(2017). Disponível em: https://www.codeigniter.com/
+<p>Acesso em: 10/03/2017<p>
+<p>
+
+<p>ANTUNES, Jonathan L..CodeIgniter Produtividade na criação de aplicações web PHP, Casa do Código 2017 <p>
+
+<p>Mysql (2017). Disponível em: https://www.mysql.com/
+<p>Acesso em: 02/04/2017<p>
+<p>
+
+<p>GoogleMaps API (2017). Disponível em: https://enterprise.google.com/intl/en_uk/maps/
+<p>Acesso em: 13/05/2017<p>
+<p>
+
+<p>Republica Virtual (2017). Disponível em: http://www.republicavirtual.com.br/cep/index.php
+Acesso em: 23/06/2017
+<p>
+
+<p>Boostrap (2017). Disponível em: http://getbootstrap.com/
+<p>Acesso em: 29/4/2017<p>
+<p>
+<p>SILVA, Mauricio S.. Bootstrap 3.3.5, Novatec 2015 <p>
+<p>PHP (2017). Disponível em: http://php.net/
+<p>Acesso em: 30/3/2017<p>
+<p>
+<p>NIEDERAUER, Juliano.. PHP para quem conhece PHP, Novatec 2013<p>
