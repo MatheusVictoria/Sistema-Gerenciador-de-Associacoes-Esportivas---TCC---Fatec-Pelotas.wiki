@@ -171,7 +171,7 @@ Figura 5
 
 * Framework CodeIgniter : 
   <p>O CodeIgniter é um framework PHP open source, mantido no momento pelo British Columbia Institute of Technology, desenvolvido sobre a arquitetura MVC (Model, View, Control).
-  Segundo [Lamin 2017] com o CI, é possível desenvolver sites, APIs e sistemas das mais diversas complexidades, tudo de forma otimizada, organizada e rápida. Suas bibliotecas nativas facilitam ainda mais o processo de desenvolvimento, e ainda permitem ser estendidas	para que o funcionamento se adapte à necessidade de cada projeto.
+  Segundo [Antunes 2017] com o CI, é possível desenvolver sites, APIs e sistemas das mais diversas complexidades, tudo de forma otimizada, organizada e rápida. Suas bibliotecas nativas facilitam ainda mais o processo de desenvolvimento, e ainda permitem ser estendidas	para que o funcionamento se adapte à necessidade de cada projeto.
   Devido ao seu código ser aberto além da instituição responsável, existem muitas comunidades ao redor do mundo que dão suporte ao CI, o que proporciona uma melhor manutenção e eficiência, e facilitando a busca por informações junto com sua robusta documentação encontrada no site oficial do framework(https://codeigniter.com/user_guide).<p>  
 
 * Framework Bootstrap :
