@@ -98,7 +98,7 @@ A seguir serão apresentados os requisitos não funcionais:
 *********************************
 ## 5. Referencial Teórico
 
-<p>A indústria esportiva tem tido um crescimento considerável nos últimos anos. O professor Istvan Karoly Kasnar, durante a reunião do Comitê da Cadeia Produtiva do Desporto, argumentou que "Prática esportiva representa 1,9% do Produto Interno Bruto (PIB) brasileiro" [citar FIESP].<p>
+<p>A indústria esportiva tem tido um crescimento considerável nos últimos anos. O professor Istvan Karoly Kasnar, durante a reunião do Comitê da Cadeia Produtiva do Desporto, argumentou que "Prática esportiva representa 1,9% do Produto Interno Bruto (PIB) brasileiro" [FIESP 2013].<p>
 <p>No ano de 2015 o IBGE (Instituto Brasileiro de Geografia e Estatística) fez uma pesquisa e observou que 61,3 milhões de pessoas de 15 anos ou mais de idade praticavam algum tipo de esporte ou atividade físicas. <p>
 <p>Junto aos fatos que mostram o crescimento da pratica esportiva e seus derivados, as associações esportivas foco deste trabalho, precisam não somente para acompanhar esse desenvolvimento, mas para ter um melhor atendimento a esta demanda, expandir seus espaços, como por vezes abrir filiais em outras cidades, trazendo a necessidade da utilização de sistemas de informação para poder organizar seus dados agilizando as tomadas de decisão.  <p> 
 
