@@ -167,24 +167,29 @@ Figura 5
 ### 6.4 Tecnologias Utilizadas
 
 * PHP : 
-  <p>Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP ( _Personal_ _Home_ _Page_ ) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo. Segundo [Niederauer 2013] a quantidade, diversidade e qualidade de seus recursos, assim como a facilidade de utilização, foram os principais fatores que alavancaram seu uso em grande escala. Pode-se encontrar a documentação na pagina oficial do PHP (http://php.net/docs.php).<p>
+    <p>Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP ( _Personal_ _Home_ _Page_ ) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo.<p> 
+ > <p> Segundo [Niederauer 2013] a quantidade, diversidade e qualidade de seus recursos, assim como a facilidade de utilização, foram os principais fatores que alavancaram seu uso em grande escala.<p>
+   <p> Pode-se encontrar a documentação na pagina oficial do PHP (http://php.net/docs.php).<p>
 
 * Framework CodeIgniter : 
-  <p>O CodeIgniter é um framework PHP _open_ _source_ , mantido no momento pelo _British Columbia Institute of Technology_, desenvolvido sobre a arquitetura MVC ( _Model_ , _View_ , _Control_ ).
-  Segundo [Antunes 2017] com o CI, é possível desenvolver sites, APIs e sistemas das mais diversas complexidades, tudo de forma otimizada, organizada e rápida. Suas bibliotecas nativas facilitam ainda mais o processo de desenvolvimento, e ainda permitem ser estendidas	para que o funcionamento se adapte à necessidade de cada projeto.
-  Devido ao seu código ser aberto além da instituição responsável, existem muitas comunidades ao redor do mundo que dão suporte ao CI, o que proporciona uma melhor manutenção e eficiência, e facilitando a busca por informações junto com sua robusta documentação encontrada no site oficial do framework(https://codeigniter.com/user_guide).<p>  
+    <p>O CodeIgniter é um framework PHP open source , mantido no momento pelo British Columbia Institute of Technology, desenvolvido sobre a arquitetura MVC ( Model, View, Control ).<p>
+ > <p> Segundo [Antunes 2017] com o CI, é possível desenvolver sites, APIs e sistemas das mais diversas complexidades, tudo de forma otimizada, organizada e rápida. Suas bibliotecas nativas facilitam ainda mais o processo de desenvolvimento, e ainda permitem ser estendidas	para que o funcionamento se adapte à necessidade de cada projeto.<p>
+   <p> Devido ao seu código ser aberto além da instituição responsável, existem muitas comunidades ao redor do mundo que dão suporte ao CI, o que proporciona uma melhor manutenção e eficiência, e facilitando a busca por informações junto com sua robusta documentação encontrada no site oficial do framework(https://codeigniter.com/user_guide).<p>  
 
 * Framework Bootstrap :
-  <p>Este framework CSS( _Cascading Style Sheets_ ), criado por Mark Otto e Jacob Thornto, foi lançado na _Twitter_ _Hackweek_ que ocorreu na semana de 22 a 29 de outubro de 2011. Conforme [Silva 2015] o Bootstrap é o mais popular framework JavaScript, HTML e CSS para desenvolvimento de sites e aplicações web responsivas e alinhadas com a filosofia mobile first. Torna o desenvolvimento front-end muito mais rápido e fácil. Indicado para desenvolvedores de todos os níveis de conhecimento, dispositivos de todos os tipos e projetos de todos os tamanhos. Mais informações sobre o Bootstrap podem ser encontradas em seu site oficial em inglês (http://getbootstrap.com/)<p>
+    <p>Este framework CSS( Cascading Style Sheets ), criado por Mark Otto e Jacob Thornto, foi lançado na Twitter Hackweek que ocorreu na semana de 22 a 29 de outubro de 2011.<p> 
+ > <p> Conforme [Silva 2015] o Bootstrap é o mais popular framework JavaScript, HTML e CSS para desenvolvimento de sites e aplicações web responsivas e alinhadas com a filosofia mobile first. Torna o desenvolvimento front-end muito mais rápido e fácil. Indicado para desenvolvedores de todos os níveis de conhecimento, dispositivos de todos os tipos e projetos de todos os tamanhos. <p>
+   <p>Mais informações sobre o Bootstrap podem ser encontradas em seu site oficial em inglês (http://getbootstrap.com   /)<p>
   
 * MySQL:
   <p>O MySql é um Sistema Gerenciador de Banco de dados (SGBD) gratuito mantido atualmente pela Oracle, usando a linguagem Sql como interface.<p>
 
 * API Republica Virtual (Consulta por CEP):
-  <p>Foi utilizada API Republica Virtual  de consulta por cep, para facilitar o preenchimento de todos os cadastros que contem endereço. As informações referentes podem ser encontradas no endereço eletrônico(http://www.republicavirtual.com.br/cep/index.php/). <p>
+  <p>Foi utilizada API Republica Virtual  de consulta por cep, para facilitar o preenchimento de todos os cadastros que contem endereço. As informações referentes podem ser encontradas no endereço     eletrônico(http://www.republicavirtual.com.br/cep/index.php/). <p>
 
 * API _Google Maps_:
-  <p> Conforme [Google 2017] as APIs do _Google Maps_ fornecem ao seu aplicativo um acesso total ao banco de dados mundial do _Google_ com mais de 100 milhões de listagens de negócios e pontos de interesse. Sendo utilizado no site para auxiliar o visitante na localização dos centros de treinamento mais próximo, mais informações no site(https://enterprise.google.com/intl/en_uk/maps).<p>
+  > <p> Conforme [Google 2017], as APIs do _Google Maps_ fornecem ao seu aplicativo um acesso total ao banco de dados mundial do _Google_ com mais de 100 milhões de listagens de negócios e pontos de interesse.<p>
+    <p> Sendo utilizado no site para auxiliar o visitante na localização dos centros de treinamento mais próximo, mais         informações no site(https://enterprise.google.com/intl/en_uk/maps).<p>
 
 ### 6.5 Cronograma
 |                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
