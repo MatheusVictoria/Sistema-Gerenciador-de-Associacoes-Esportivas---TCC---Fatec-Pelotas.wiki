@@ -16,19 +16,25 @@
 
 *********************************
 
-## 1. Motivação / Justificativa
+## 1. Introdução
+<p>
+A pratica de esportes está cada vez mais presente na vida da população brasileira, com isso a indústria esportiva está crescendo e junto com ela os clubes e as associações que tem como objetivo disponibilizar locais para está pratica.
+Junto com o todo esse processo de desenvolvimento as associações esportivas muitas vezes precisam de mais espaço, não somente para dar um maior conforto para seu público, como também trazer novas modalidades, o que é muito comum para poder atrair outros públicos. Junto a isso a expansão de território também acaba sendo importante, por vezes é necessário ter mais de um centro de treinamento, na mesma cidade ou em outras, e nesse ponto 
+<p>
+
+## 2. Motivação / Justificativa
 
 Ciente de que nos dias atuais as associações esportivas, por vezes, possuem mais de um centro de treinamento, o que potencializa a dificuldade de reunir e organizar as informações referentes a estes centros, pensou-se em desenvolver uma aplicação visando facilitar o acesso a estas informações de forma organizada e centralizada.
 
 *********************************
 
-## 2. Objetivos
+## 3. Objetivos
 
-### 2.1 Objetivos Gerais
+### 3.1 Objetivos Gerais
 
 Desenvolver um sistema web que permita o gerenciamento e divulgação de eventos com intuito de auxiliar o controle de pagamentos dos alunos.
 
-###  2.2 Objetivos Específicos
+###  3.2 Objetivos Específicos
 
  Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários.
 
@@ -47,13 +53,13 @@ Desenvolver um sistema web que permita o gerenciamento e divulgação de eventos
 
 *********************************
 
-## 3. Levantamento de Requisitos
+## 4. Levantamento de Requisitos
 As técnicas usadas no levantamento de requisitos foram:
 + Reunião com o cliente
 + Brainstorm
 + Análise de sistemas existentes
 
-### 3.1 Requisitos Funcionais
+### 4.1 Requisitos Funcionais
 A seguir serão apresentados os requisitos funcionais:
 + [RF 001] Cadastrar alunos
 + [RF 002] Cadastrar professores
@@ -75,7 +81,7 @@ A seguir serão apresentados os requisitos funcionais:
 + [RF 018] Registrar histórico de aulas
 + [RF 019] Registrar histórico médico dos alunos
 
-### 3.2 Requisitos não Funcionais
+### 4.2 Requisitos não Funcionais
 A seguir serão apresentados os requisitos não funcionais:
 + [RNF 001] O sistema deve salvar o log de cada usuário com data/hora e alteração feita
 + [RNF 002] O sistema deve ser Web
@@ -84,40 +90,40 @@ A seguir serão apresentados os requisitos não funcionais:
 + [RNF 005] O sistema deve permitir que as mensalidades sejam vistas somente pelos usuários autorizados de cada região.
 
 *********************************
-## 4. Referencial Teórico
+## 5. Referencial Teórico
 
-<p>A indústria esportiva tem tido um crescimento considerável nos últimos anos, segundo [Kansar 2013] "Prática esportiva representa 1,9% do Produto Interno Bruto (PIB) brasileiro", durante a reunião do Comitê da Cadeia Produtiva do Desporto.<p>
-<p>No ano de 2015 o IBGE (Instituto Brasileiro de Geografia e Estatística) fez uma pesquisa onde 61,3 milhões de pessoas de 15 anos ou mais de idade praticavam algum tipo de esporte ou atividade físicas. <p>
-<p>Junto aos fatos que mostram o crescimento da pratica esportiva e seus derivados, as associações esportivas foco deste trabalho, precisam não somente para acompanhar esse desenvolvimento, mas para ter um melhor atendimento a está demanda expandir seus espaços, como por vezes abrir filiais em outras cidades, trazendo a necessidade da utilização de sistemas de informação para poder organizar seus dados e agilizar nas tomadas de decisão.  <p> 
+<p>A indústria esportiva tem tido um crescimento considerável nos últimos anos. O professor Istvan Karoly Kasnar, durante a reunião do Comitê da Cadeia Produtiva do Desporto, argumentou que "Prática esportiva representa 1,9% do Produto Interno Bruto (PIB) brasileiro" [citar FIESP].<p>
+<p>No ano de 2015 o IBGE (Instituto Brasileiro de Geografia e Estatística) fez uma pesquisa e observou que 61,3 milhões de pessoas de 15 anos ou mais de idade praticavam algum tipo de esporte ou atividade físicas. <p>
+<p>Junto aos fatos que mostram o crescimento da pratica esportiva e seus derivados, as associações esportivas foco deste trabalho, precisam não somente para acompanhar esse desenvolvimento, mas para ter um melhor atendimento a esta demanda, expandir seus espaços, como por vezes abrir filiais em outras cidades, trazendo a necessidade da utilização de sistemas de informação para poder organizar seus dados agilizando as tomadas de decisão.  <p> 
 
-### 4.1 Analise de Sistemas Similares
+### 5.1 Analise de Sistemas Similares
 Para o desenvolvimento do sistema foram avaliados dois sistemas existentes no mercado.
 
-O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte das necessidades, ele é um sistema baseado em assinaturas, onde o cliente cria uma conta e paga uma mensalidade para utilizar o serviço. A desvantagem encontrada é que o aplicativo acaba sendo muito genérico, deixando seus módulos enrijecidos para poder atender todo o tipo de cliente. A vantagem do SGAE é que ele é focado em um cliente especifico, podendo ser atualizado de acordo com as necessidades deste.
+O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte das necessidades, ele é um sistema baseado em assinaturas. O cliente precisa criar uma conta e pagar uma mensalidade para utilizar o serviço. A desvantagem encontrada é que o aplicativo acaba sendo muito genérico, deixando seus módulos enrijecidos para poder atender todo o tipo de cliente. Em comparação ao DojoWeb, o SGAE, sistema aqui proposto, traz a vantagem de ser focado em um cliente especifico, podendo ser atualizado de acordo com as necessidades deste.
 
-O segundo sistema analisado foi o IblackBelt, assim como o primeiro ele também é um software web que trabalha através de assinaturas, tendo manos módulos que o DojoWeb, porem ao fazer a assinatura sistema cria um site pré-definido permitindo ao cliente ter mais visibilidade na web. O site disponibilizado pelo SGAE é totalmente customizado para o cliente.
+O segundo sistema analisado foi o IblackBelt. Assim como o primeiro ele também é um software web que trabalha através de assinaturas, tendo menos módulos que o DojoWeb, porém, ao fazer a assinatura, o sistema cria um site pré-definido permitindo ao cliente ter mais visibilidade na web. O site disponibilizado pelo SGAE é totalmente customizado para o cliente.
 
 *********************************
 
-## 5. Projeto do Sistema
+## 6. Projeto do Sistema
 A proposta do projeto é desenvolver um sistema com o intuito de centralizar as informações pertinentes da rotina do cliente.  
 
-### 5.1 Diagrama ER
+### 6.1 Diagrama ER
 
-<p>Na Figura 1 abaixo vemos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas, a seguir temos uma lista das principais tabelas com um resumo de seu funcionamento.
-Mensalidade : armazena a data de vencimento, data de pagamento e o valor da mensalidade, através dela será gerado relatórios de andamento dos pagamento.
-Histórico de aula: recebera um resumo da aula, gravando a data e a turma.
-Presença: armazena o aluno, a turma e a data, sendo que o controle será feito pelo campo data, a partir de que aja registro de data o sistema entendera que o aluno estava presente.
-Histórico do aluno: recebera uma breve descrição de alguma ocorrência , gravando o tipo de lesão.
-Log: é nesta tabela que ficarão salvas todas as movimentações feitas pelo usuário, por exemplo a alteração no cadastro de um aluno.
-Permissão: contem todos os tipos de permissões de cada tipo de usuário.
-Tipo: recebera os tipos de usuário do sistema.
-As tabelas patrocinador, evento e contato são exclusivas da área de visitantes (site), por isso não tem ligação com as tabelas que fazem parte do gerenciador.<p>
+<p>Na Figura 1 abaixo vemos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas. A seguir temos uma lista das principais tabelas com um resumo de seu funcionamento:
++ Mensalidade : armazena a data de vencimento, data de pagamento e o valor da mensalidade. Através dela serão gerados relatórios de andamento dos pagamento.
++ Histórico de aula: receberá um resumo da aula, gravando a data e a turma.
++ Presença: armazena o aluno, a turma e a data. O controle será feito pelo campo data, ou seja, sempre que houver um registro de data o sistema entenderá que o aluno esteve presente na aula.
++ Histórico do aluno: receberá uma breve descrição de alguma ocorrência, gravando o tipo de lesão.
++ Log: é nesta tabela que ficarão salvas todas as movimentações feitas pelo usuário, por exemplo a alteração no cadastro de um aluno.
++ Permissão: contém todos os tipos de permissões de cada tipo de usuário.
++ Tipo: recebera os tipos de usuário do sistema.
+As tabelas Patrocinador, Evento e Contato são exclusivas da área de visitantes (site), por isso não tem ligação com as tabelas que fazem parte do gerenciador.<p>
   
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/Bd_tcc.png)
 **Figura 1 - Diagrama ER**
 
-### 5.2 Funcionalidades do Sistema 
+### 6.2 Funcionalidades do Sistema 
 
 <p>
 Para exemplificar algumas das funcionalidades do sistema será apresentado a prototipagem das telas referentes a elas iniciando na Figura 2.
@@ -141,7 +147,7 @@ Temos na Figura 4 o cadastro de usuários, onde serão incluídas o nome e a sen
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_usuario.jpg)
 Figura 4
 
-### 5.3 Diagrama de Casos de Uso
+### 6.3 Diagrama de Casos de Uso
 <p>
 A seguir temos o diagrama de casos de uso, Figura 5, onde pode-se identificar quatro atores, onde o aluno tem somente a função de registrar a sua presença através do cartão onde se encontra o seu QRCode, o professor poderá faze o registro de histórico de aula, fazer registro de ocorrência de um aluno caso haja á necessidade e também registrar a presença do aluno caso ele não tenha seu código ainda, o administrador fará uso dos módulos de cadastro de aluno, cadastro de professores, cadastro de modalidades, cadastro de centro de treinamentos e gerar relatórios, o gerente por sua vez realizará todas as funções do administrador e será o responsável por cadastrar novos usuários e novos tipos de usuários caso venha a ser preciso.
 <p>
@@ -150,7 +156,7 @@ A seguir temos o diagrama de casos de uso, Figura 5, onde pode-se identificar qu
 
 Figura 5
 
-### 5.4 Tecnologias Utilizadas
+### 6.4 Tecnologias Utilizadas
 
 * PHP : 
   <p>Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP (Personal Home Page) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo. Segundo [Niederauer 2013] a quantidade, diversidade e qualidade de seus recursos, assim como a facilidade de utilização, foram os principais fatores que alavancaram seu uso em grande escala. Pode-se encontrar a documentação na pagina oficial do PHP (http://php.net/docs.php).<p>
@@ -172,7 +178,7 @@ Figura 5
 * API Google Maps:
   <p> Conforme [Google 2017] as APIs do Google Maps fornecem ao seu aplicativo um acesso total ao banco de dados mundial do Google com mais de 100 milhões de listagens de negócios e pontos de interesse. Sendo utilizado no site para auxiliar o visitante na localização dos centros de treinamento mais próximo, mais informações no site(https://enterprise.google.com/intl/en_uk/maps).<p>
 
-### 5.4 Cronograma
+### 6.4 Cronograma
 |                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|:---:|
 | Aprofundar os conhecimentos sobre a linguagem de programação PHP | R  | R    | R   | A   | X   | X   |     |     |     |     |
@@ -200,7 +206,7 @@ Figura 5
 
 *********************************
 
-## 6. Considerações da Banca Anterior
+## 7. Considerações da Banca Anterior
 
 A seguir temos a tabela contendo as considerações e status das ações tomadas.
 
@@ -219,8 +225,8 @@ A seguir temos a tabela contendo as considerações e status das ações tomadas
 *********************************
 
 
-## 8. Referencias
-<p>IBGE(2015) Instituto Brasileiro de Geografia e Estatísticas. Disponível em : http://www.ibge.gov.br/home/presidencia/noticias/imprensa/ppts/00000029561305112017134017762895.pdf
+## 9. Referencias
+<p>IBGE(2017) Instituto Brasileiro de Geografia e Estatísticas. Disponível em : http://www.ibge.gov.br/home/presidencia/noticias/imprensa/ppts/00000029561305112017134017762895.pdf
 <p>Acesso em: 15/06/2017<p> <p>
 
 <p>Codeigniter(2017). Disponível em: https://www.codeigniter.com/
@@ -244,8 +250,15 @@ Acesso em: 23/06/2017
 <p>Boostrap (2017). Disponível em: http://getbootstrap.com/
 <p>Acesso em: 29/4/2017<p>
 <p>
+
 <p>SILVA, Mauricio S.. Bootstrap 3.3.5, Novatec 2015 <p>
 <p>PHP (2017). Disponível em: http://php.net/
 <p>Acesso em: 30/3/2017<p>
 <p>
+
 <p>NIEDERAUER, Juliano.. PHP para quem conhece PHP, Novatec 2013<p>
+
+<p>
+Fiesp (2017) Federação das Industrias do Estado de São Paulo Disponível em: http://www.fiesp.com.br/noticias/pratica-esportiva-representa-19-do-pib-brasileiro-afirma-professor-da-fgv-durante-reuniao-da-comissao-da-cadeia-produtiva-do-desporto-da-fiesp/
+<p>Acesso em: 17/06/2017<p>
+<p>
