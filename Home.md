@@ -151,7 +151,7 @@ Figura 4
 
 ### 6.3 Diagrama de Casos de Uso
 <p>
-A seguir temos o diagrama de casos de uso, Figura 5, onde pode-se identificar quatro atores, onde o aluno tem somente a função de registrar a sua presença através do cartão onde se encontra o seu QRCode, o professor poderá faze o registro de histórico de aula, fazer registro de ocorrência de um aluno caso haja á necessidade e também registrar a presença do aluno caso ele não tenha seu código ainda, o administrador fará uso dos módulos de cadastro de aluno, cadastro de professores, cadastro de modalidades, cadastro de centro de treinamentos e gerar relatórios, o gerente por sua vez realizará todas as funções do administrador e será o responsável por cadastrar novos usuários e novos tipos de usuários caso venha a ser preciso.
+A seguir temos o diagrama de casos de uso, Figura 5, onde pode-se identificar quatro atores. O aluno tem somente a função de registrar a sua presença através do cartão onde se encontra o seu QRCode, o professor poderá faze o registro de histórico de aula, fazer registro de ocorrência de um aluno caso haja á necessidade e também registrar a presença do aluno caso ele não tenha seu código ainda, o administrador fará uso dos módulos de cadastro de aluno, cadastro de professores, cadastro de modalidades, cadastro de centro de treinamentos e gerar relatórios, o gerente por sua vez realizará todas as funções do administrador e será o responsável por cadastrar novos usuários e novos tipos de usuários caso venha a ser preciso.
 <p>
 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/9f6d1a731797f414d089052dea092d16306169d8/diagrama%20de%20casos%20de%20uso.jpg)
@@ -180,7 +180,7 @@ Figura 5
 * API Google Maps:
   <p> Conforme [Google 2017] as APIs do Google Maps fornecem ao seu aplicativo um acesso total ao banco de dados mundial do Google com mais de 100 milhões de listagens de negócios e pontos de interesse. Sendo utilizado no site para auxiliar o visitante na localização dos centros de treinamento mais próximo, mais informações no site(https://enterprise.google.com/intl/en_uk/maps).<p>
 
-### 6.4 Cronograma
+### 6.5 Cronograma
 |                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|:---:|
 | Aprofundar os conhecimentos sobre a linguagem de programação PHP | R  | R    | R   | A   | X   | X   |     |     |     |     |
@@ -227,7 +227,7 @@ A seguir temos a tabela contendo as considerações e status das ações tomadas
 *********************************
 
 
-## 9. Referencias
+## 8. Referencias
 <p>IBGE(2017) Instituto Brasileiro de Geografia e Estatísticas. Disponível em : http://www.ibge.gov.br/home/presidencia/noticias/imprensa/ppts/00000029561305112017134017762895.pdf
 <p>Acesso em: 15/06/2017<p> <p>
 
