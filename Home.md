@@ -1,6 +1,6 @@
 ![logosenac](http://187.7.106.14:7963/uploads/grupo-projeto-de-desenvolvimento/app_buylist/b26773d2e2/logosenac.jpg)
 
-## Integrantes do Projeto
+## Integrantes do Projeto _teste_
 
 #### Matheus Silva Victoria - matheussvictoria2@gmail.com
 
