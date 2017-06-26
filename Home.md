@@ -18,7 +18,7 @@
 
 ## 1. Introdução
 <p>
-A pratica de esportes está cada vez mais presente na vida da _população_ brasileira, com isso a indústria esportiva está crescendo e junto com ela os clubes e as associações que tem como objetivo disponibilizar locais para está pratica.
+A pratica de esportes está cada vez mais presente na vida da população brasileira, com isso a indústria esportiva está crescendo e junto com ela os clubes e as associações que tem como objetivo disponibilizar locais para está pratica.
 Junto com o todo esse processo de desenvolvimento as associações esportivas muitas vezes precisam de mais espaço, não somente para dar um maior conforto para seu público, como também trazer novas modalidades, o que é muito comum para poder atrair outros públicos. Junto a isso a expansão de território também acaba sendo importante, por vezes é necessário ter mais de um centro de treinamento, na mesma cidade ou em outras, e nesse ponto 
 <p>
 
@@ -111,6 +111,7 @@ A proposta do projeto é desenvolver um sistema com o intuito de centralizar as 
 ### 6.1 Diagrama ER
 
 <p>Na Figura 1 abaixo vemos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas. A seguir temos uma lista das principais tabelas com um resumo de seu funcionamento:
+
 + Mensalidade : armazena a data de vencimento, data de pagamento e o valor da mensalidade. Através dela serão gerados relatórios de andamento dos pagamento.
 + Histórico de aula: receberá um resumo da aula, gravando a data e a turma.
 + Presença: armazena o aluno, a turma e a data. O controle será feito pelo campo data, ou seja, sempre que houver um registro de data o sistema entenderá que o aluno esteve presente na aula.
@@ -118,6 +119,7 @@ A proposta do projeto é desenvolver um sistema com o intuito de centralizar as 
 + Log: é nesta tabela que ficarão salvas todas as movimentações feitas pelo usuário, por exemplo a alteração no cadastro de um aluno.
 + Permissão: contém todos os tipos de permissões de cada tipo de usuário.
 + Tipo: recebera os tipos de usuário do sistema.
+
 As tabelas Patrocinador, Evento e Contato são exclusivas da área de visitantes (site), por isso não tem ligação com as tabelas que fazem parte do gerenciador.<p>
   
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/Bd_tcc.png)
