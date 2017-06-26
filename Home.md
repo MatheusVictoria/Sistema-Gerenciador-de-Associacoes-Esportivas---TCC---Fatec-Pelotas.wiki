@@ -19,8 +19,14 @@
 ## 1. Introdução
 <p>
 A pratica de esportes está cada vez mais presente na vida da população brasileira, com isso a indústria esportiva está crescendo e junto com ela os clubes e as associações que tem como objetivo disponibilizar locais para está pratica.
-Junto com o todo esse processo de desenvolvimento as associações esportivas muitas vezes precisam de mais espaço, não somente para dar um maior conforto para seu público, como também trazer novas modalidades, o que é muito comum para poder atrair outros públicos. Junto a isso a expansão de território também acaba sendo importante, por vezes é necessário ter mais de um centro de treinamento, na mesma cidade ou em outras, e nesse ponto 
 <p>
+<p>
+Junto com o todo esse processo de desenvolvimento as associações esportivas muitas vezes precisam de mais espaço, não somente para dar um maior conforto para seu público, como também trazer novas modalidades, o que é muito comum para poder atrair outros públicos. Junto a isso a expansão de território também acaba sendo importante, por vezes é necessário ter mais de um centro de treinamento, na mesma cidade ou em outras, e nesse ponto começam as dificuldades com a organização de dados e o as tomadas de decisões.
+<p>
+<p>
+Centralizar esses dados trona-se fundamental para a continuidade do crescimento dessas organizações, e um sistema de informação que possa organizar, centralizar e agilizar essas informações é de grande ajuda nessa nova fase. Por isso se tem como objetivo desenvolver um sistema web que alcance essas necessidades. 
+<p>
+
 
 ## 2. Motivação / Justificativa
 
