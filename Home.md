@@ -17,36 +17,34 @@
 *********************************
 
 ## 1. Introdução
-<p>
-A pratica de esportes está cada vez mais presente na vida da população brasileira, com isso a indústria esportiva está crescendo e junto com ela os clubes e as associações que tem como objetivo disponibilizar locais para está pratica.
-<p>
-<p>
-Junto com o todo esse processo de desenvolvimento as associações esportivas muitas vezes precisam de mais espaço, não somente para dar um maior conforto para seu público, como também trazer novas modalidades, o que é muito comum para poder atrair outros públicos. Junto a isso a expansão de território também acaba sendo importante, por vezes é necessário ter mais de um centro de treinamento, na mesma cidade ou em outras, e nesse ponto começam as dificuldades com a organização de dados e o as tomadas de decisões.
-<p>
-<p>
-Centralizar esses dados trona-se fundamental para a continuidade do crescimento dessas organizações, e um sistema de informação que possa organizar, centralizar e agilizar essas informações é de grande ajuda nessa nova fase. Por isso se tem como objetivo desenvolver um sistema web que alcance essas necessidades. 
-<p>
+<p> A prática de esportes está cada vez mais presente na vida da população brasileira, com isso a indústria esportiva está crescendo e junto com ela os clubes e as associações que tem como objetivo disponibilizar locais para esta pratica. </p>
 
+<p> Junto com o todo esse processo de desenvolvimento, as associações esportivas, muitas vezes, precisam de mais espaço, não somente para dar um maior conforto para seu público, como também trazer novas modalidades, o que é muito comum para poder atrair outros públicos. Junto a isso a expansão de território também acaba sendo importante. Por vezes é necessário ter mais de um centro de treinamento, na mesma cidade ou em outras, e nesse ponto começam as dificuldades com a organização de dados e as tomadas de decisões. </p>
 
-## 2. Motivação / Justificativa
+<p> Centralizar esses dados torna-se fundamental para a continuidade do crescimento dessas organizações. Um sistema de informação que possa organizar, centralizar e agilizar essas informações é de grande ajuda nessa nova fase. Por isso se tem como objetivo desenvolver um sistema web que alcance tais necessidades. </p>
 
-Ciente de que nos dias atuais as associações esportivas, por vezes, possuem mais de um centro de treinamento, o que potencializa a dificuldade de reunir e organizar as informações referentes a estes centros, pensou-se em desenvolver uma aplicação visando facilitar o acesso a estas informações de forma organizada e centralizada.
+## 2. Referencial Teórico
 
-*********************************
+<p> A indústria esportiva tem tido um crescimento considerável nos últimos anos. O professor Istvan Karoly Kasnar, durante a reunião do Comitê da Cadeia Produtiva do Desporto, argumentou que "Prática esportiva representa 1,9% do Produto Interno Bruto (PIB) brasileiro" [FIESP 2013].</p>
+<p> No ano de 2015 o IBGE (Instituto Brasileiro de Geografia e Estatística) fez uma pesquisa e observou que 61,3 milhões de pessoas de 15 anos ou mais de idade praticavam algum tipo de esporte ou atividade físicas. </p>
 
-## 3. Objetivos
+<p> Junto aos fatos que mostram o crescimento da pratica esportiva e seus derivados, as associações esportivas, foco deste trabalho, precisam não somente para acompanhar esse desenvolvimento, mas para ter um melhor atendimento a esta demanda, expandir seus espaços, como por vezes abrir filiais em outras cidades, trazendo a necessidade da utilização de sistemas de informação para poder organizar seus dados agilizando as tomadas de decisão. </p> 
 
-### 3.1 Objetivos Gerais
+### 2.1 Analise de Sistemas Similares
+<p> Para o desenvolvimento do sistema foram avaliados dois sistemas existentes no mercado.
+O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte das necessidades, ele é um sistema baseado em assinaturas. O cliente precisa criar uma conta e pagar uma mensalidade para utilizar o serviço. A desvantagem encontrada é que o aplicativo acaba sendo muito genérico, deixando seus módulos enrijecidos para poder atender todo o tipo de cliente. Em comparação ao DojoWeb, o SGAE, sistema aqui proposto, traz a vantagem de ser focado em um cliente especifico, podendo ser atualizado de acordo com as necessidades deste. </p>
 
-Desenvolver um sistema web que permita o gerenciamento e divulgação de eventos com intuito de auxiliar o controle de pagamentos dos alunos.
+<p> O segundo sistema analisado foi o IblackBelt. Assim como o primeiro ele também é um software web que trabalha através de assinaturas, tendo menos módulos que o DojoWeb, porém, ao fazer a assinatura, o sistema cria um site pré-definido permitindo ao cliente ter mais visibilidade na web. Em contrapartida, o site disponibilizado pelo SGAE é totalmente customizado para o cliente. </p>
 
-###  3.2 Objetivos Específicos
+### 2.2 Objetivos
 
- Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários.
+<p> Este projeto tem como objetivo geral desenvolver um sistema web que permita o gerenciamento e divulgação de eventos com intuito de auxiliar o controle de pagamentos dos alunos. </p>
+
+<p> Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários:
 
 + Aprofundar os conhecimentos sobre a linguagem de programação PHP
-+ Estudar o _Framework Codigniter_
-+ Estudar o _Framework Bootstrap_
++ Estudar o _Framework Codigniter_ 
++ Estudar o _Framework Bootstrap_ 
 + Estudar a API _GoogleMaps_ 
 + Entender as necessidades do cliente
 + Levantar os requisitos funcionais e não funcionais
@@ -56,17 +54,26 @@ Desenvolver um sistema web que permita o gerenciamento e divulgação de eventos
 + Desenvolver o sistema de geração de relatórios
 + Desenvolver o sistema de geração de gráficos
 + Desenvolver o sistema de controle de acesso dos usuários
+</p>
+
+*********************************
+
+## 3. Motivação / Justificativa
+
+<p> Ciente de que nos dias atuais as associações esportivas, por vezes, possuem mais de um centro de treinamento, o que potencializa a dificuldade de reunir e organizar as informações referentes a estes centros, pensou-se em desenvolver uma aplicação visando facilitar o acesso a estas informações de forma organizada e centralizada. </p>
 
 *********************************
 
 ## 4. Levantamento de Requisitos
-As técnicas usadas no levantamento de requisitos foram:
+<p> As técnicas usadas no levantamento de requisitos foram: </p>
+
 + Reunião com o cliente
 + Brainstorm
 + Análise de sistemas existentes
 
 ### 4.1 Requisitos Funcionais
-A seguir serão apresentados os requisitos funcionais:
+<p> A seguir serão apresentados os requisitos funcionais: </p>
+
 + [RF 001] Cadastrar alunos
 + [RF 002] Cadastrar professores
 + [RF 003] Cadastrar modalidade
@@ -88,7 +95,8 @@ A seguir serão apresentados os requisitos funcionais:
 + [RF 019] Registrar histórico médico dos alunos
 
 ### 4.2 Requisitos não Funcionais
-A seguir serão apresentados os requisitos não funcionais:
+<p> A seguir serão apresentados os requisitos não funcionais: </p>
+
 + [RNF 001] O sistema deve salvar o log de cada usuário com data/hora e alteração feita
 + [RNF 002] O sistema deve ser Web
 + [RNF 003] O sistema deve rodar na versão mais recente dos navegadores mais populares
@@ -96,102 +104,82 @@ A seguir serão apresentados os requisitos não funcionais:
 + [RNF 005] O sistema deve permitir que as mensalidades sejam vistas somente pelos usuários autorizados de cada região.
 
 *********************************
-## 5. Referencial Teórico
 
-<p>A indústria esportiva tem tido um crescimento considerável nos últimos anos. O professor Istvan Karoly Kasnar, durante a reunião do Comitê da Cadeia Produtiva do Desporto, argumentou que "Prática esportiva representa 1,9% do Produto Interno Bruto (PIB) brasileiro" [FIESP 2013].<p>
-<p>No ano de 2015 o IBGE (Instituto Brasileiro de Geografia e Estatística) fez uma pesquisa e observou que 61,3 milhões de pessoas de 15 anos ou mais de idade praticavam algum tipo de esporte ou atividade físicas. <p>
-<p>Junto aos fatos que mostram o crescimento da pratica esportiva e seus derivados, as associações esportivas foco deste trabalho, precisam não somente para acompanhar esse desenvolvimento, mas para ter um melhor atendimento a esta demanda, expandir seus espaços, como por vezes abrir filiais em outras cidades, trazendo a necessidade da utilização de sistemas de informação para poder organizar seus dados agilizando as tomadas de decisão.  <p> 
+## 5. Projeto do Sistema
+<p> A proposta do projeto é desenvolver um sistema com o intuito de centralizar as informações pertinentes da rotina do cliente. </p>
 
-### 5.1 Analise de Sistemas Similares
-Para o desenvolvimento do sistema foram avaliados dois sistemas existentes no mercado.
+### 5.1 Diagrama ER
+<p> Na Figura 1 abaixo vemos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas. A seguir temos uma lista das principais tabelas com um resumo de seu funcionamento: </p>
+ 
++ **Mensalidade** : armazena a data de vencimento, data de pagamento e o valor da mensalidade. Através dela serão gerados relatórios de andamento dos pagamentos.
++ **Histórico de aula**: receberá um resumo da aula, gravando a data e a turma.
++ **Presença**: armazena o aluno, a turma e a data. O controle será feito pelo campo data, ou seja, sempre que houver um registro de data o sistema entenderá que o aluno esteve presente na aula.
++ **Histórico do aluno**: receberá uma breve descrição de alguma ocorrência, gravando o tipo de lesão.
++ **Log**: é nesta tabela que ficarão salvas todas as movimentações feitas pelo usuário, por exemplo a alteração no cadastro de um aluno.
++ **Permissão**: contém todos os tipos de permissões de cada tipo de usuário.
++ **Tipo**: recebera os tipos de usuário do sistema.
 
-O DojoWeb foi o primeiro _software_ a ser analisado, apesar de suprir boa parte das necessidades, ele é um sistema baseado em assinaturas. O cliente precisa criar uma conta e pagar uma mensalidade para utilizar o serviço. A desvantagem encontrada é que o aplicativo acaba sendo muito genérico, deixando seus módulos enrijecidos para poder atender todo o tipo de cliente. Em comparação ao DojoWeb, o SGAE, sistema aqui proposto, traz a vantagem de ser focado em um cliente especifico, podendo ser atualizado de acordo com as necessidades deste.
-
-O segundo sistema analisado foi o IblackBelt. Assim como o primeiro ele também é um _software_ _web_ que trabalha através de assinaturas, tendo menos módulos que o DojoWeb, porém, ao fazer a assinatura, o sistema cria um site pré-definido permitindo ao cliente ter mais visibilidade na web. O site disponibilizado pelo SGAE é totalmente customizado para o cliente.
-
-*********************************
-
-## 6. Projeto do Sistema
-A proposta do projeto é desenvolver um sistema com o intuito de centralizar as informações pertinentes da rotina do cliente.  
-
-### 6.1 Diagrama ER
-
-<p>Na Figura 1 abaixo vemos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas. A seguir temos uma lista das principais tabelas com um resumo de seu funcionamento:
-
-+ Mensalidade : armazena a data de vencimento, data de pagamento e o valor da mensalidade. Através dela serão gerados relatórios de andamento dos pagamento.
-+ Histórico de aula: receberá um resumo da aula, gravando a data e a turma.
-+ Presença: armazena o aluno, a turma e a data. O controle será feito pelo campo data, ou seja, sempre que houver um registro de data o sistema entenderá que o aluno esteve presente na aula.
-+ Histórico do aluno: receberá uma breve descrição de alguma ocorrência, gravando o tipo de lesão.
-+ Log: é nesta tabela que ficarão salvas todas as movimentações feitas pelo usuário, por exemplo a alteração no cadastro de um aluno.
-+ Permissão: contém todos os tipos de permissões de cada tipo de usuário.
-+ Tipo: recebera os tipos de usuário do sistema.
-
-As tabelas Patrocinador, Evento e Contato são exclusivas da área de visitantes (site), por isso não tem ligação com as tabelas que fazem parte do gerenciador.<p>
+<p> As tabelas Patrocinador, Evento e Contato são exclusivas da área de visitantes (site), por isso não tem ligação com as tabelas que fazem parte do gerenciador. </p>
   
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/Bd_tcc.png)
 **Figura 1 - Diagrama ER**
 
-### 6.2 Funcionalidades do Sistema 
+### 5.2 Funcionalidades do Sistema 
 
-<p>
-Para exemplificar algumas das funcionalidades do sistema será apresentado a prototipagem das telas referentes a elas iniciando na Figura 2.
-Conforme vemos na Figura 2, temos o cadastro de centro de treinamento onde são colocadas as principais informações sobre cada local.
-<p>
+<p> Para exemplificar algumas das funcionalidades do sistema será apresentada a prototipagem das telas referentes a elas iniciando na Figura 2. Conforme vemos na Figura 2, temos o cadastro de centro de treinamento onde são colocadas as principais informações sobre cada local. </p>
 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_ct.jpg)
-Figura 2
+**Figura 2**
 
-<p>
-Na Figura 3 temos a tela de lista de graduações onde temos uma tabela com a lista contendo as informações das graduações o ícone que direciona a tela para editar.
-<p>
+<p> Na Figura 3 vemos a tela de graduações contendo uma tabela com a relação das graduações e um ícone que direciona para a tela de edição. </p>
 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/lista_grad.jpg)
-Figura 3
+**Figura 3**
 
-<p>
-Temos na Figura 4 o cadastro de usuários, onde serão incluídas o nome e a senha para acesso ao sistema, o tipo de usuário que fará o controle de acesso, ou seja, é através dele que o sistema saberá com quais módulos o usuário poderá interagir, e o campo ativo que será responsável por verificar se o usuário está sendo utilizado.
-<p>
+<p> Temos na Figura 4 o cadastro de usuários. Neste formulário poderão ser incluídos o nome e a senha para acesso ao sistema, o tipo de usuário que fará o controle de acesso, ou seja, é através dele que o sistema saberá com quais módulos o usuário poderá interagir, e o campo ativo que será responsável por verificar se o usuário está sendo ou não utilizado. </p>
 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_usuario.jpg)
-Figura 4
+**Figura 4**
 
-### 6.3 Diagrama de Casos de Uso
-<p>
-A seguir temos o diagrama de casos de uso, Figura 5, onde pode-se identificar quatro atores. O aluno tem somente a função de registrar a sua presença através do cartão onde se encontra o seu QRCode, o professor poderá faze o registro de histórico de aula, fazer registro de ocorrência de um aluno caso haja á necessidade e também registrar a presença do aluno caso ele não tenha seu código ainda, o administrador fará uso dos módulos de cadastro de aluno, cadastro de professores, cadastro de modalidades, cadastro de centro de treinamentos e gerar relatórios, o gerente por sua vez realizará todas as funções do administrador e será o responsável por cadastrar novos usuários e novos tipos de usuários caso venha a ser preciso.
-<p>
+### 5.3 Diagrama de Casos de Uso
+<p> A seguir temos o diagrama de casos de uso, Figura 5, onde pode-se identificar quatro atores. O aluno tem somente a função de registrar a sua presença através de um cartão contendo um QRCode específico. O professor poderá fazer o registro de histórico de aula, registro de ocorrência de um aluno, caso haja a necessidade, e também registrar a presença do aluno caso ele não tenha seu código ainda. O administrador fará uso dos módulos de cadastro de aluno, cadastro de professores, cadastro de modalidades, cadastro de centro de treinamentos e gerar relatórios. O gerente, por sua vez, realizará todas as funções do administrador e será o responsável por cadastrar novos usuários e novos tipos de usuários. </p>
 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/9f6d1a731797f414d089052dea092d16306169d8/diagrama%20de%20casos%20de%20uso.jpg)
 
-Figura 5
+**Figura 5**
 
-### 6.4 Tecnologias Utilizadas
+### 5.4 Tecnologias Utilizadas
 
-* PHP : 
-    <p>Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP ( _Personal_ _Home_ _Page_ ) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo.<p> 
- > <p> Segundo [Niederauer 2013] a quantidade, diversidade e qualidade de seus recursos, assim como a facilidade de utilização, foram os principais fatores que alavancaram seu uso em grande escala.<p>
-   <p> Pode-se encontrar a documentação na pagina oficial do PHP (http://php.net/docs.php).<p>
+* **PHP** : 
+ <p> Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP ( _Personal_ _Home_ _Page_ ) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo. </p>
+ 
+ > <p> Segundo [Niederauer 2013] a quantidade, diversidade e qualidade de seus recursos, assim como a facilidade de utilização, foram os principais fatores que alavancaram seu uso em grande escala. </p>
+ <p>Pode-se encontrar a documentação na pagina oficial do PHP (http://php.net/docs.php). </p>
 
-* Framework CodeIgniter : 
-    <p>O CodeIgniter é um framework PHP open source , mantido no momento pelo British Columbia Institute of Technology, desenvolvido sobre a arquitetura MVC ( Model, View, Control ).<p>
- > <p> Segundo [Antunes 2017] com o CI, é possível desenvolver sites, APIs e sistemas das mais diversas complexidades, tudo de forma otimizada, organizada e rápida. Suas bibliotecas nativas facilitam ainda mais o processo de desenvolvimento, e ainda permitem ser estendidas	para que o funcionamento se adapte à necessidade de cada projeto.<p>
-   <p> Devido ao seu código ser aberto além da instituição responsável, existem muitas comunidades ao redor do mundo que dão suporte ao CI, o que proporciona uma melhor manutenção e eficiência, e facilitando a busca por informações junto com sua robusta documentação encontrada no site oficial do framework(https://codeigniter.com/user_guide).<p>  
+* **_Framework CodeIgniter_** :
+ <p> O CodeIgniter é um framework PHP open source, mantido no momento pelo British Columbia Institute of Technology, desenvolvido sobre a arquitetura MVC ( Model, View, Control ). </p>
 
-* Framework Bootstrap :
-    <p>Este framework CSS( Cascading Style Sheets ), criado por Mark Otto e Jacob Thornto, foi lançado na Twitter Hackweek que ocorreu na semana de 22 a 29 de outubro de 2011.<p> 
- > <p> Conforme [Silva 2015] o Bootstrap é o mais popular framework JavaScript, HTML e CSS para desenvolvimento de sites e aplicações web responsivas e alinhadas com a filosofia mobile first. Torna o desenvolvimento front-end muito mais rápido e fácil. Indicado para desenvolvedores de todos os níveis de conhecimento, dispositivos de todos os tipos e projetos de todos os tamanhos. <p>
-   <p>Mais informações sobre o Bootstrap podem ser encontradas em seu site oficial em inglês (http://getbootstrap.com   /)<p>
+ > <p> Segundo [Antunes 2017] com o CI, é possível desenvolver sites, APIs e sistemas das mais diversas complexidades, tudo de forma otimizada, organizada e rápida. Suas bibliotecas nativas facilitam ainda mais o processo de desenvolvimento, e ainda permitem ser estendidas para que o funcionamento se adapte à necessidade de cada projeto. </p>
+ <p> Devido ao seu código ser aberto além da instituição responsável, existem muitas comunidades ao redor do mundo que dão suporte ao CI, o que proporciona uma melhor manutenção e eficiência, e facilitando a busca por informações junto com sua robusta documentação encontrada no site oficial do framework (https://codeigniter.com/user_guide). </p>  
+
+* **_Framework Bootstrap_** :
+
+ <p> Este framework CSS ( Cascading Style Sheets ), criado por Mark Otto e Jacob Thornto, foi lançado no evento Twitter Hackweek que ocorreu na semana de 22 a 29 de outubro de 2011. </p> 
+
+ > <p> Conforme [Silva 2015] o Bootstrap é o mais popular framework JavaScript, HTML e CSS para desenvolvimento de sites e aplicações web responsivas e alinhadas com a filosofia mobile first. Torna o desenvolvimento front-end muito mais rápido e fácil. Indicado para desenvolvedores de todos os níveis de conhecimento, dispositivos de todos os tipos e projetos de todos os tamanhos. </p>
+ <p> Mais informações sobre o Bootstrap podem ser encontradas em seu site oficial em inglês (http://getbootstrap.com/). </p>
   
-* MySQL:
-  <p>O MySql é um Sistema Gerenciador de Banco de dados (SGBD) gratuito mantido atualmente pela Oracle, usando a linguagem Sql como interface.<p>
+* **MySQL** :
+ <p> O MySql é um Sistema Gerenciador de Banco de dados (SGBD) gratuito mantido atualmente pela Oracle, usando a linguagem SQL como interface. </p>
 
-* API Republica Virtual (Consulta por CEP):
-  <p>Foi utilizada API Republica Virtual  de consulta por cep, para facilitar o preenchimento de todos os cadastros que contem endereço. As informações referentes podem ser encontradas no endereço     eletrônico(http://www.republicavirtual.com.br/cep/index.php/). <p>
+* **API Republica Virtual (Consulta por CEP)** :
+ <p> Foi utilizada API Republica Virtual de consulta por cep, para facilitar o preenchimento de todos os cadastros que contem endereço. As informações referentes podem ser encontradas no endereço eletrônico (http://www.republicavirtual.com.br/cep/index.php/). </p>
 
-* API _Google Maps_:
-  > <p> Conforme [Google 2017], as APIs do _Google Maps_ fornecem ao seu aplicativo um acesso total ao banco de dados mundial do _Google_ com mais de 100 milhões de listagens de negócios e pontos de interesse.<p>
-    <p> Sendo utilizado no site para auxiliar o visitante na localização dos centros de treinamento mais próximo, mais         informações no site(https://enterprise.google.com/intl/en_uk/maps).<p>
+* **API _Google Maps_** :
+ > <p> Conforme [Google 2017], as APIs do _Google Maps_ fornecem ao seu aplicativo um acesso total ao banco de dados mundial do _Google_ com mais de 100 milhões de listagens de negócios e pontos de interesse.</p>
+ <p>Sendo utilizado no site para auxiliar o visitante na localização dos centros de treinamento mais próximo, mais informações no site (https://enterprise.google.com/intl/en_uk/maps). </p>
 
-### 6.5 Cronograma
+### 5.5 Cronograma
 |                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|:---:|
 | Aprofundar os conhecimentos sobre a linguagem de programação PHP | R  | R    | R   | A   | X   | X   |     |     |     |     |
@@ -219,7 +207,7 @@ Figura 5
 
 *********************************
 
-## 7. Considerações da Banca Anterior
+## 6. Considerações da Banca Anterior
 
 A seguir temos a tabela contendo as considerações e status das ações tomadas.
 
@@ -238,7 +226,7 @@ A seguir temos a tabela contendo as considerações e status das ações tomadas
 *********************************
 
 
-## 8. Referencias
+## 7. Referencias
 <p>IBGE(2017) Instituto Brasileiro de Geografia e Estatísticas. Disponível em : http://www.ibge.gov.br/home/presidencia/noticias/imprensa/ppts/00000029561305112017134017762895.pdf
 <p>Acesso em: 15/06/2017<p> <p>
 
