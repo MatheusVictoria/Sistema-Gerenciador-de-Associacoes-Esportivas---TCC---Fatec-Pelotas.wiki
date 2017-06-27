@@ -150,32 +150,31 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 
 ### 5.4 Tecnologias Utilizadas
 
-* **PHP** : 
+**PHP**
  <p> Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP ( _Personal Home Page_ ) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo. </p>
  
  > <p> Segundo [Niederauer 2013] a quantidade, diversidade e qualidade de seus recursos, assim como a facilidade de utilização, foram os principais fatores que alavancaram seu uso em grande escala. </p>
  <p>Pode-se encontrar a documentação na pagina oficial do PHP (http://php.net/docs.php). </p>
 
-* **_Framework CodeIgniter_** :
+**_Framework CodeIgniter_**
  <p> O CodeIgniter é um framework PHP open source, mantido no momento pelo British Columbia Institute of Technology, desenvolvido sobre a arquitetura MVC ( Model, View, Control ). </p>
 
  > <p> Segundo [Antunes 2017] com o CI, é possível desenvolver sites, APIs e sistemas das mais diversas complexidades, tudo de forma otimizada, organizada e rápida. Suas bibliotecas nativas facilitam ainda mais o processo de desenvolvimento, e ainda permitem ser estendidas para que o funcionamento se adapte à necessidade de cada projeto. </p>
  <p> Devido ao seu código ser aberto além da instituição responsável, existem muitas comunidades ao redor do mundo que dão suporte ao CI, o que proporciona uma melhor manutenção e eficiência, e facilitando a busca por informações junto com sua robusta documentação encontrada no site oficial do framework (https://codeigniter.com/user_guide). </p>  
 
-* **_Framework Bootstrap_** :
-
+**_Framework Bootstrap_**
  <p> Este framework CSS ( Cascading Style Sheets ), criado por Mark Otto e Jacob Thornto, foi lançado no evento Twitter Hackweek que ocorreu na semana de 22 a 29 de outubro de 2011. </p> 
 
  > <p> Conforme [Silva 2015] o Bootstrap é o mais popular framework JavaScript, HTML e CSS para desenvolvimento de sites e aplicações web responsivas e alinhadas com a filosofia mobile first. Torna o desenvolvimento front-end muito mais rápido e fácil. Indicado para desenvolvedores de todos os níveis de conhecimento, dispositivos de todos os tipos e projetos de todos os tamanhos. </p>
  <p> Mais informações sobre o Bootstrap podem ser encontradas em seu site oficial em inglês (http://getbootstrap.com/). </p>
   
-* **MySQL** :
+**MySQL**
  <p> O MySql é um Sistema Gerenciador de Banco de dados (SGBD) gratuito mantido atualmente pela Oracle, usando a linguagem SQL como interface. </p>
 
-* **API Republica Virtual (Consulta por CEP)** :
+**API Republica Virtual (Consulta por CEP)**
  <p> Foi utilizada API Republica Virtual de consulta por cep, para facilitar o preenchimento de todos os cadastros que contem endereço. As informações referentes podem ser encontradas no endereço eletrônico (http://www.republicavirtual.com.br/cep/index.php/). </p>
 
-* **API _Google Maps_** :
+**API _Google Maps_**
  > <p> Conforme [Google 2017], as APIs do _Google Maps_ fornecem ao seu aplicativo um acesso total ao banco de dados mundial do _Google_ com mais de 100 milhões de listagens de negócios e pontos de interesse.</p>
  <p>Sendo utilizado no site para auxiliar o visitante na localização dos centros de treinamento mais próximo, mais informações no site (https://enterprise.google.com/intl/en_uk/maps). </p>
 
