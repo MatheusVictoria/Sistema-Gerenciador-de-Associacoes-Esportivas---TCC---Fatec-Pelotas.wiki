@@ -151,7 +151,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 ### 5.4 Tecnologias Utilizadas
 
 * **PHP** : 
- <p> Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP ( _Personal_ _Home_ _Page_ ) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo. </p>
+ <p> Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP ( _Personal Home Page_ ) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo. </p>
  
  > <p> Segundo [Niederauer 2013] a quantidade, diversidade e qualidade de seus recursos, assim como a facilidade de utilização, foram os principais fatores que alavancaram seu uso em grande escala. </p>
  <p>Pode-se encontrar a documentação na pagina oficial do PHP (http://php.net/docs.php). </p>
