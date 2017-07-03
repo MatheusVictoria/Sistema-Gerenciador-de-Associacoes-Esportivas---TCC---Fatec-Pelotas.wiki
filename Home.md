@@ -23,20 +23,28 @@
 
 <p> Centralizar esses dados torna-se fundamental para a continuidade do crescimento dessas organizações. Um sistema de informação que possa organizar, centralizar e agilizar essas informações é de grande ajuda nessa nova fase. Por isso se tem como objetivo desenvolver um sistema web que alcance tais necessidades. </p>
 
-## 2. Referencial Teórico
+*********************************
+
+## 2. Motivação / Justificativa
+
+<p> Ciente de que nos dias atuais as associações esportivas, por vezes, possuem mais de um centro de treinamento, o que potencializa a dificuldade de reunir e organizar as informações referentes a estes centros, pensou-se em desenvolver uma aplicação visando facilitar o acesso a estas informações de forma organizada e centralizada. </p>
+
+*********************************
+
+## 3. Referencial Teórico
 
 <p> A indústria esportiva tem tido um crescimento considerável nos últimos anos. O professor Istvan Karoly Kasnar, durante a reunião do Comitê da Cadeia Produtiva do Desporto, argumentou que "Prática esportiva representa 1,9% do Produto Interno Bruto (PIB) brasileiro" [FIESP 2013].</p>
 <p> No ano de 2015 o IBGE (Instituto Brasileiro de Geografia e Estatística) fez uma pesquisa e observou que 61,3 milhões de pessoas de 15 anos ou mais de idade praticavam algum tipo de esporte ou atividade físicas. </p>
 
 <p> Junto aos fatos que mostram o crescimento da pratica esportiva e seus derivados, as associações esportivas, foco deste trabalho, precisam não somente para acompanhar esse desenvolvimento, mas para ter um melhor atendimento a esta demanda, expandir seus espaços, como por vezes abrir filiais em outras cidades, trazendo a necessidade da utilização de sistemas de informação para poder organizar seus dados agilizando as tomadas de decisão. </p> 
 
-### 2.1 Analise de Sistemas Similares
+### 3.1 Analise de Sistemas Similares
 <p> Para o desenvolvimento do sistema foram avaliados dois sistemas existentes no mercado.
 O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte das necessidades, ele é um sistema baseado em assinaturas. O cliente precisa criar uma conta e pagar uma mensalidade para utilizar o serviço. A desvantagem encontrada é que o aplicativo acaba sendo muito genérico, deixando seus módulos enrijecidos para poder atender todo o tipo de cliente. Em comparação ao DojoWeb, o SGAE, sistema aqui proposto, traz a vantagem de ser focado em um cliente especifico, podendo ser atualizado de acordo com as necessidades deste. </p>
 
 <p> O segundo sistema analisado foi o IblackBelt. Assim como o primeiro ele também é um software web que trabalha através de assinaturas, tendo menos módulos que o DojoWeb, porém, ao fazer a assinatura, o sistema cria um site pré-definido permitindo ao cliente ter mais visibilidade na web. Em contrapartida, o site disponibilizado pelo SGAE é totalmente customizado para o cliente. </p>
 
-### 2.2 Objetivos
+### 3.2 Objetivos
 
 <p> Este projeto tem como objetivo geral desenvolver um sistema web que permita o gerenciamento e divulgação de eventos com intuito de auxiliar o controle de pagamentos dos alunos. </p>
 
@@ -58,20 +66,17 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 
 *********************************
 
-## 3. Motivação / Justificativa
+## 4. Projeto do Sistema
+<p> A proposta do projeto é desenvolver um sistema com o intuito de centralizar as informações pertinentes da rotina do cliente. </p>
 
-<p> Ciente de que nos dias atuais as associações esportivas, por vezes, possuem mais de um centro de treinamento, o que potencializa a dificuldade de reunir e organizar as informações referentes a estes centros, pensou-se em desenvolver uma aplicação visando facilitar o acesso a estas informações de forma organizada e centralizada. </p>
-
-*********************************
-
-## 4. Levantamento de Requisitos
+### 4.1 Levantamento de Requisitos
 <p> As técnicas usadas no levantamento de requisitos foram: </p>
 
 + Reunião com o cliente
 + Brainstorm
 + Análise de sistemas existentes
 
-### 4.1 Requisitos Funcionais
+### 4.2 Requisitos Funcionais
 <p> A seguir serão apresentados os requisitos funcionais: </p>
 
 + [RF 001] Cadastrar alunos
@@ -94,7 +99,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 + [RF 018] Registrar histórico de aulas
 + [RF 019] Registrar histórico médico dos alunos
 
-### 4.2 Requisitos não Funcionais
+### 4.3 Requisitos não Funcionais
 <p> A seguir serão apresentados os requisitos não funcionais: </p>
 
 + [RNF 001] O sistema deve salvar o log de cada usuário com data/hora e alteração feita
@@ -103,12 +108,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 + [RNF 004] O sistema deve ter layout responsivo
 + [RNF 005] O sistema deve permitir que as mensalidades sejam vistas somente pelos usuários autorizados de cada região.
 
-*********************************
-
-## 5. Projeto do Sistema
-<p> A proposta do projeto é desenvolver um sistema com o intuito de centralizar as informações pertinentes da rotina do cliente. </p>
-
-### 5.1 Diagrama ER
+### 4.4 Diagrama ER
 <p> Na Figura 1 abaixo vemos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas. A seguir temos uma lista das principais tabelas com um resumo de seu funcionamento: </p>
  
 + **Mensalidade** : armazena a data de vencimento, data de pagamento e o valor da mensalidade. Através dela serão gerados relatórios de andamento dos pagamentos.
@@ -124,7 +124,15 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/Bd_tcc.png)
 **Figura 1 - Diagrama ER**
 
-### 5.2 Funcionalidades do Sistema 
+### 4.5 Diagrama de Casos de Uso
+<p> A seguir temos o diagrama de casos de uso, Figura 5, onde pode-se identificar quatro atores. O aluno tem somente a função de registrar a sua presença através de um cartão contendo um QRCode específico. O professor poderá fazer o registro de histórico de aula, registro de ocorrência de um aluno, caso haja a necessidade, e também registrar a presença do aluno caso ele não tenha seu código ainda. O administrador fará uso dos módulos de cadastro de aluno, cadastro de professores, cadastro de modalidades, cadastro de centro de treinamentos e gerar relatórios. O gerente, por sua vez, realizará todas as funções do administrador e será o responsável por cadastrar novos usuários e novos tipos de usuários. </p>
+
+![](https://raw.githubusercontent.com/MatheusVictoria/imagens/9f6d1a731797f414d089052dea092d16306169d8/diagrama%20de%20casos%20de%20uso.jpg)
+
+**Figura 5**
+
+
+### 4.6 Funcionalidades do Sistema 
 
 <p> Para exemplificar algumas das funcionalidades do sistema será apresentada a prototipagem das telas referentes a elas iniciando na Figura 2. Conforme vemos na Figura 2, temos o cadastro de centro de treinamento onde são colocadas as principais informações sobre cada local. </p>
 
@@ -141,44 +149,39 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_usuario.jpg)
 **Figura 4**
 
-### 5.3 Diagrama de Casos de Uso
-<p> A seguir temos o diagrama de casos de uso, Figura 5, onde pode-se identificar quatro atores. O aluno tem somente a função de registrar a sua presença através de um cartão contendo um QRCode específico. O professor poderá fazer o registro de histórico de aula, registro de ocorrência de um aluno, caso haja a necessidade, e também registrar a presença do aluno caso ele não tenha seu código ainda. O administrador fará uso dos módulos de cadastro de aluno, cadastro de professores, cadastro de modalidades, cadastro de centro de treinamentos e gerar relatórios. O gerente, por sua vez, realizará todas as funções do administrador e será o responsável por cadastrar novos usuários e novos tipos de usuários. </p>
-
-![](https://raw.githubusercontent.com/MatheusVictoria/imagens/9f6d1a731797f414d089052dea092d16306169d8/diagrama%20de%20casos%20de%20uso.jpg)
-
-**Figura 5**
-
-### 5.4 Tecnologias Utilizadas
+### 4.7 Tecnologias Utilizadas
 
 **PHP**
- <p> Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP ( _Personal Home Page_ ) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo. </p>
+ <p> Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP ( _Personal Home Page_ ) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo, Segundo [Niederauer 2013]. </p>
  
- > <p> Segundo [Niederauer 2013] a quantidade, diversidade e qualidade de seus recursos, assim como a facilidade de utilização, foram os principais fatores que alavancaram seu uso em grande escala. </p>
+ > <p> A quantidade, diversidade e qualidade de seus recursos, assim como a facilidade de utilização, foram os principais fatores que alavancaram seu uso em grande escala. </p>
  <p>Pode-se encontrar a documentação na pagina oficial do PHP (http://php.net/docs.php). </p>
 
 **_Framework CodeIgniter_**
- <p> O CodeIgniter é um framework PHP open source, mantido no momento pelo British Columbia Institute of Technology, desenvolvido sobre a arquitetura MVC ( Model, View, Control ). </p>
+ <p> O CodeIgniter é um framework PHP open source, mantido no momento pelo British Columbia Institute of Technology, desenvolvido sobre a arquitetura MVC ( Model, View, Control ), Segundo [Antunes 2017]. </p>
 
- > <p> Segundo [Antunes 2017] com o CI, é possível desenvolver sites, APIs e sistemas das mais diversas complexidades, tudo de forma otimizada, organizada e rápida. Suas bibliotecas nativas facilitam ainda mais o processo de desenvolvimento, e ainda permitem ser estendidas para que o funcionamento se adapte à necessidade de cada projeto. </p>
+ > <p> Com o CI, é possível desenvolver sites, APIs e sistemas das mais diversas complexidades, tudo de forma otimizada, organizada e rápida. Suas bibliotecas nativas facilitam ainda mais o processo de desenvolvimento, e ainda permitem ser estendidas para que o funcionamento se adapte à necessidade de cada projeto. </p>
  <p> Devido ao seu código ser aberto além da instituição responsável, existem muitas comunidades ao redor do mundo que dão suporte ao CI, o que proporciona uma melhor manutenção e eficiência, e facilitando a busca por informações junto com sua robusta documentação encontrada no site oficial do framework (https://codeigniter.com/user_guide). </p>  
 
 **_Framework Bootstrap_**
- <p> Este framework CSS ( Cascading Style Sheets ), criado por Mark Otto e Jacob Thornto, foi lançado no evento Twitter Hackweek que ocorreu na semana de 22 a 29 de outubro de 2011. </p> 
+ <p> Este framework CSS ( Cascading Style Sheets ), criado por Mark Otto e Jacob Thornto, foi lançado no evento Twitter Hackweek que ocorreu na semana de 22 a 29 de outubro de 2011, Conforme [Silva 2015]. </p> 
 
- > <p> Conforme [Silva 2015] o Bootstrap é o mais popular framework JavaScript, HTML e CSS para desenvolvimento de sites e aplicações web responsivas e alinhadas com a filosofia mobile first. Torna o desenvolvimento front-end muito mais rápido e fácil. Indicado para desenvolvedores de todos os níveis de conhecimento, dispositivos de todos os tipos e projetos de todos os tamanhos. </p>
+ > <p>O Bootstrap é o mais popular framework JavaScript, HTML e CSS para desenvolvimento de sites e aplicações web responsivas e alinhadas com a filosofia mobile first. Torna o desenvolvimento front-end muito mais rápido e fácil. Indicado para desenvolvedores de todos os níveis de conhecimento, dispositivos de todos os tipos e projetos de todos os tamanhos. </p>
  <p> Mais informações sobre o Bootstrap podem ser encontradas em seu site oficial em inglês (http://getbootstrap.com/). </p>
   
 **MySQL**
  <p> O MySql é um Sistema Gerenciador de Banco de dados (SGBD) gratuito mantido atualmente pela Oracle, usando a linguagem SQL como interface. </p>
 
-**API Republica Virtual (Consulta por CEP)**
- <p> Foi utilizada API Republica Virtual de consulta por cep, para facilitar o preenchimento de todos os cadastros que contem endereço. As informações referentes podem ser encontradas no endereço eletrônico (http://www.republicavirtual.com.br/cep/index.php/). </p>
+**API ViaCep (Consulta por CEP)**
+ <p> Foi utilizada API ViaCep de consulta por cep, para facilitar o preenchimento de todos os cadastros que contem endereço. As informações referentes podem ser encontradas no endereço eletrônico (https://viacep.com.br/). </p>
 
 **API _Google Maps_**
- > <p> Conforme [Google 2017], as APIs do _Google Maps_ fornecem ao seu aplicativo um acesso total ao banco de dados mundial do _Google_ com mais de 100 milhões de listagens de negócios e pontos de interesse.</p>
- <p>Sendo utilizado no site para auxiliar o visitante na localização dos centros de treinamento mais próximo, mais informações no site (https://enterprise.google.com/intl/en_uk/maps). </p>
+ <p> Conforme [Google 2017],
+ 
+> as APIs do _Google Maps_ fornecem ao seu aplicativo um acesso total ao banco de dados mundial do _Google_ com mais de 100 milhões de listagens de negócios e pontos de interesse.</p>
+ <p>Sendo utilizado no site para auxiliar o visitante na localização dos centros de treinamento mais próximo, outas informações no site (https://enterprise.google.com/intl/en_uk/maps). </p>
 
-### 5.5 Cronograma
+### 4.8 Cronograma
 |                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|:---:|
 | Aprofundar os conhecimentos sobre a linguagem de programação PHP | R  | R    | R   | A   | X   | X   |     |     |     |     |
@@ -206,7 +209,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 
 *********************************
 
-## 6. Considerações da Banca Anterior
+## 5. Considerações da Banca Anterior
 
 A seguir temos a tabela contendo as considerações e status das ações tomadas.
 
@@ -225,40 +228,30 @@ A seguir temos a tabela contendo as considerações e status das ações tomadas
 *********************************
 
 
-## 7. Referencias
-<p>IBGE(2017) Instituto Brasileiro de Geografia e Estatísticas. Disponível em : http://www.ibge.gov.br/home/presidencia/noticias/imprensa/ppts/00000029561305112017134017762895.pdf
-<p>Acesso em: 15/06/2017<p> <p>
-
-<p>Codeigniter(2017). Disponível em: https://www.codeigniter.com/
-<p>Acesso em: 10/03/2017<p>
-<p>
+## 6. Referencias
 
 <p>ANTUNES, Jonathan L..CodeIgniter Produtividade na criação de aplicações web PHP, Casa do Código 2017 <p>
 
-<p>Mysql (2017). Disponível em: https://www.mysql.com/
-<p>Acesso em: 02/04/2017<p>
-<p>
+<p>Boostrap (2017). Disponível em: http://getbootstrap.com/, Acesso em: 29/4/2017<p>
 
-<p>GoogleMaps API (2017). Disponível em: https://enterprise.google.com/intl/en_uk/maps/
-<p>Acesso em: 13/05/2017<p>
-<p>
+<p>Codeigniter(2017). Disponível em: https://www.codeigniter.com/, Acesso em: 10/03/2017<p>
 
-<p>Republica Virtual (2017). Disponível em: http://www.republicavirtual.com.br/cep/index.php
-Acesso em: 23/06/2017
-<p>
+<p>Fiesp (2017) Federação das Industrias do Estado de São Paulo Disponível em: http://www.fiesp.com.br/noticias/pratica-esportiva-representa-19-do-pib-brasileiro-afirma-professor-da-fgv-durante-reuniao-da-comissao-da-cadeia-produtiva-do-desporto-da-fiesp/, Acesso em: 17/06/2017<p>
 
-<p>Boostrap (2017). Disponível em: http://getbootstrap.com/
-<p>Acesso em: 29/4/2017<p>
-<p>
+<p>GoogleMaps API (2017). Disponível em: https://enterprise.google.com/intl/en_uk/maps/, Acesso em: 13/05/2017<p>
+
+<p>IBGE(2017) Instituto Brasileiro de Geografia e Estatísticas. Disponível em : http://www.ibge.gov.br/home/presidencia/noticias/imprensa/ppts/00000029561305112017134017762895.pdf, Acesso em: 15/06/2017<p> 
+
+<p>Mysql (2017). Disponível em: https://www.mysql.com/, Acesso em: 02/04/2017<p>
+
+<p>PHP (2017). Disponível em: http://php.net/, Acesso em: 30/3/2017<p>
+
+<p>Republica Virtual (2017). Disponível em: http://www.republicavirtual.com.br/cep/index.php, Acesso em: 23/06/2017<p>
 
 <p>SILVA, Mauricio S.. Bootstrap 3.3.5, Novatec 2015 <p>
-<p>PHP (2017). Disponível em: http://php.net/
-<p>Acesso em: 30/3/2017<p>
-<p>
 
-<p>NIEDERAUER, Juliano.. PHP para quem conhece PHP, Novatec 2013<p>
 
-<p>
-Fiesp (2017) Federação das Industrias do Estado de São Paulo Disponível em: http://www.fiesp.com.br/noticias/pratica-esportiva-representa-19-do-pib-brasileiro-afirma-professor-da-fgv-durante-reuniao-da-comissao-da-cadeia-produtiva-do-desporto-da-fiesp/
-<p>Acesso em: 17/06/2017<p>
-<p>
+
+
+
+
