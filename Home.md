@@ -212,17 +212,18 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 
 A seguir temos a tabela contendo as considerações e status das ações tomadas.
 
-| **Professor** |                                                **Considerações**                                                |                                        **Status**                                       |
-|:---------:|:-------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------:|
-|  Angelo   |                                        Criar nome para o Sistema                                        | Criado um nome provisório                                                           |
-|  Angelo   |                                              vai implantar?                                             | Em análise                                                                          |
-|   Angelo  |                           Como assim "O Professor vê as mensalidades"? RNF 005                          | Em análise (cogitando não focar somente no professor mas no centro de treinamento)  |
-|   Angelo  |                                      Onde estão os eventos nos RF?                                      | Feito                                                                               |
-|   Angelo  |                                    Cronograma depois das tecnologias?                                   | Feito                                                                               |
-|   Angelo  |                                         Quem serão os usuários?                                         | Professores e  funcionários, dependendo da estrutura da associação                  |
-|   Angelo  |                                        Onde está a complexidade?                                        | Buscando novos recursos (Controle de frequência, Histórico médico dos aluno e etc.) |
-|   Angelo  |                                         Controle de frequência.                                         | Feito                                                                               |
-|   Carlos  | Ver como exemplo sistema e o que existe na Gracie Academy (Universidade - Kids - Diet - WomanEmpowered) | Em análise                                                  
+| Professor |                       Sugestões                      |                            Status                            |
+|:---------:|:----------------------------------------------------:|:------------------------------------------------------------:|
+|  Ângelo   |              Tem treinamento específico?             | Não, é criado um tipo de treino de acordo com a turma no dia |
+|  Ângelo   |              RF010 - Onde está no banco?             | Feito                                                        |
+|   Ângelo  |         Mensalidade → como sei se está pago?         | Feito (adicionado data de vencimento)                        |
+|   Ângelo  |  Como vai controlar a entrada do aluno na academia?  | Implementar com QRCode                                       |
+|   Ângelo  |            Como controla o aluno inativo?            | Feito (adicionado campo na tabela aluno)                     |
+|   Ângelo  |       Como sei qual é o Professor de um aluno?       | Através da turma                                             |
+|   Ângelo  |                 Quem treinou o aluno?                | Através do registro de aula                                  |
+|  Gladimir | Implementar registro de entrada de alunos com QRCode |                       Será implementado                      |
+| Gladimir  | Histórico da aula.                                   |                                                              |
+| Gladimir  | Tabela aluno => inserir campo: dataInativacao (date) |                                                              |  
 
 *********************************
 
