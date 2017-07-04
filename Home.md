@@ -131,25 +131,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 
 **Figura 5**
 
-
-### 4.6 Funcionalidades do Sistema 
-
-<p> Para exemplificar algumas das funcionalidades do sistema será apresentada a prototipagem das telas referentes a elas iniciando na Figura 2. Conforme vemos na Figura 2, temos o cadastro de centro de treinamento onde são colocadas as principais informações sobre cada local. </p>
-
-![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_ct.jpg)
-**Figura 2**
-
-<p> Na Figura 3 vemos a tela de graduações contendo uma tabela com a relação das graduações e um ícone que direciona para a tela de edição. </p>
-
-![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/lista_grad.jpg)
-**Figura 3**
-
-<p> Temos na Figura 4 o cadastro de usuários. Neste formulário poderão ser incluídos o nome e a senha para acesso ao sistema, o tipo de usuário que fará o controle de acesso, ou seja, é através dele que o sistema saberá com quais módulos o usuário poderá interagir, e o campo ativo que será responsável por verificar se o usuário está sendo ou não utilizado. </p>
-
-![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_usuario.jpg)
-**Figura 4**
-
-### 4.7 Tecnologias Utilizadas
+### 4.6 Tecnologias Utilizadas
 
 **PHP**
  <p> Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP ( _Personal Home Page_ ) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo, Segundo [Niederauer 2013]. </p>
@@ -180,6 +162,23 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
  
 > as APIs do _Google Maps_ fornecem ao seu aplicativo um acesso total ao banco de dados mundial do _Google_ com mais de 100 milhões de listagens de negócios e pontos de interesse.</p>
  <p>Sendo utilizado no site para auxiliar o visitante na localização dos centros de treinamento mais próximo, outas informações no site (https://enterprise.google.com/intl/en_uk/maps). </p>
+
+### 4.7 Funcionalidades do Sistema 
+
+<p> Para exemplificar algumas das funcionalidades do sistema será apresentada a prototipagem das telas referentes a elas iniciando na Figura 2. Conforme vemos na Figura 2, temos o cadastro de centro de treinamento onde são colocadas as principais informações sobre cada local. </p>
+
+![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_ct.jpg)
+**Figura 2**
+
+<p> Na Figura 3 vemos a tela de graduações contendo uma tabela com a relação das graduações e um ícone que direciona para a tela de edição. </p>
+
+![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/lista_grad.jpg)
+**Figura 3**
+
+<p> Temos na Figura 4 o cadastro de usuários. Neste formulário poderão ser incluídos o nome e a senha para acesso ao sistema, o tipo de usuário que fará o controle de acesso, ou seja, é através dele que o sistema saberá com quais módulos o usuário poderá interagir, e o campo ativo que será responsável por verificar se o usuário está sendo ou não utilizado. </p>
+
+![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_usuario.jpg)
+**Figura 4**
 
 ### 4.8 Cronograma
 |                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
