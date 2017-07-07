@@ -129,7 +129,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/9f6d1a731797f414d089052dea092d16306169d8/diagrama%20de%20casos%20de%20uso.jpg)
 
-**Figura 5**
+**Figura 2 - Diagrama de casos de uso**
 
 ### 4.6 Tecnologias Utilizadas
 
@@ -168,17 +168,17 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 <p> Para exemplificar algumas das funcionalidades do sistema será apresentada a prototipagem das telas referentes a elas iniciando na Figura 2. Conforme vemos na Figura 2, temos o cadastro de centro de treinamento onde são colocadas as principais informações sobre cada local. </p>
 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_ct.jpg)
-**Figura 2**
+**Figura 3 - Tela de cadastro de treinamento**
 
 <p> Na Figura 3 vemos a tela de graduações contendo uma tabela com a relação das graduações e um ícone que direciona para a tela de edição. </p>
 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/lista_grad.jpg)
-**Figura 3**
+**Figura 4 - Tela de lista de graduações**
 
 <p> Temos na Figura 4 o cadastro de usuários. Neste formulário poderão ser incluídos o nome e a senha para acesso ao sistema, o tipo de usuário que fará o controle de acesso, ou seja, é através dele que o sistema saberá com quais módulos o usuário poderá interagir, e o campo ativo que será responsável por verificar se o usuário está sendo ou não utilizado. </p>
 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_usuario.jpg)
-**Figura 4**
+**Figura 5 - Tela de cadastro de usuários**
 
 ### 4.8 Cronograma
 |                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
@@ -228,27 +228,27 @@ A seguir temos a tabela contendo as considerações e status das ações tomadas
 *********************************
 
 
-## 6. Referencias
+## 6. Referências
 
-<p>ANTUNES, Jonathan L..CodeIgniter Produtividade na criação de aplicações web PHP, Casa do Código 2017 <p>
+<p>ANTUNES, Jonathan L..CodeIgniter Produtividade na criação de aplicações web PHP. Casa do Código 2017 <p>
 
-<p>Boostrap (2017). Disponível em: http://getbootstrap.com/, Acesso em: 29/4/2017<p>
+<p>Boostrap (2017). Disponível em: http://getbootstrap.com/. Acesso em: 29/4/2017<p>
 
-<p>Codeigniter(2017). Disponível em: https://www.codeigniter.com/, Acesso em: 10/03/2017<p>
+<p>Codeigniter(2017). Disponível em: https://www.codeigniter.com/. Acesso em: 10/03/2017<p>
 
-<p>Fiesp (2017) Federação das Industrias do Estado de São Paulo Disponível em: http://www.fiesp.com.br/noticias/pratica-esportiva-representa-19-do-pib-brasileiro-afirma-professor-da-fgv-durante-reuniao-da-comissao-da-cadeia-produtiva-do-desporto-da-fiesp/, Acesso em: 17/06/2017<p>
+<p>Fiesp (2017) Federação das Industrias do Estado de São Paulo Disponível em: http://www.fiesp.com.br/noticias/pratica-esportiva-representa-19-do-pib-brasileiro-afirma-professor-da-fgv-durante-reuniao-da-comissao-da-cadeia-produtiva-do-desporto-da-fiesp/. Acesso em: 17/06/2017<p>
 
-<p>GoogleMaps API (2017). Disponível em: https://enterprise.google.com/intl/en_uk/maps/, Acesso em: 13/05/2017<p>
+<p>GoogleMaps API (2017). Disponível em: https://enterprise.google.com/intl/en_uk/maps/. Acesso em: 13/05/2017<p>
 
 <p>IBGE(2017) Instituto Brasileiro de Geografia e Estatísticas. Disponível em : http://www.ibge.gov.br/home/presidencia/noticias/imprensa/ppts/00000029561305112017134017762895.pdf, Acesso em: 15/06/2017<p> 
 
-<p>Mysql (2017). Disponível em: https://www.mysql.com/, Acesso em: 02/04/2017<p>
+<p>Mysql (2017). Disponível em: https://www.mysql.com/. Acesso em: 02/04/2017<p>
 
-<p>PHP (2017). Disponível em: http://php.net/, Acesso em: 30/3/2017<p>
+<p>PHP (2017). Disponível em: http://php.net/. Acesso em: 30/3/2017<p>
 
-<p>Republica Virtual (2017). Disponível em: http://www.republicavirtual.com.br/cep/index.php, Acesso em: 23/06/2017<p>
+<p>Republica Virtual (2017). Disponível em: http://www.republicavirtual.com.br/cep/index.php. Acesso em: 23/06/2017<p>
 
-<p>SILVA, Mauricio S.. Bootstrap 3.3.5, Novatec 2015 <p>
+<p>SILVA, Mauricio S.. Bootstrap 3.3.5 . Novatec 2015 <p>
 
 
 
