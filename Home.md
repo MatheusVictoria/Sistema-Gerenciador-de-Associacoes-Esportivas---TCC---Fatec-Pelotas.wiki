@@ -51,7 +51,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 <p> Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários:
 
 + Aprofundar os conhecimentos sobre a linguagem de programação PHP
-+ Estudar o _Framework Codigniter_ 
++ Estudar o _Framework Codeigniter_ 
 + Estudar o _Framework Bootstrap_ 
 + Estudar a API _GoogleMaps_ 
 + Entender as necessidades do cliente
