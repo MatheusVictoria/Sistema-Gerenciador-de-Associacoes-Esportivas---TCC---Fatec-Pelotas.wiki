@@ -51,7 +51,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 <p> Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários:
 
 + Aprofundar os conhecimentos sobre a linguagem de programação PHP
-+ Estudar o _Framework Codeigniter_ 
++ Estudar o _Framework CodeIgniter_ 
 + Estudar o _Framework Bootstrap_ 
 + Estudar a API _GoogleMaps_ 
 + Entender as necessidades do cliente
@@ -184,7 +184,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 |                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|:---:|
 | Aprofundar os conhecimentos sobre a linguagem de programação PHP | R  | R    | R   | A   | X   | X   |     |     |     |     |
-| Estudar o Framework Codigniter                                   | R   | R   | R   | A   | X   | X   | X   | X   |     |     |
+| Estudar o Framework CodeIgniter                                   | R   | R   | R   | A   | X   | X   | X   | X   |     |     |
 | Estudar o Framework Bootstrap                                    | R   | R   | R    | A    |     |     |     |     |     |     |
 | Estudar a API GoogleMaps                                         |     |     | A   | A   | X   | X   |     |     |     |     |
 | Entender as necessidades do cliente                              | R   |     |     |     |     |     |     |     |     |     |
@@ -234,7 +234,7 @@ A seguir temos a tabela contendo as considerações e status das ações tomadas
 
 <p>Boostrap (2017). Disponível em: http://getbootstrap.com/. Acesso em: 29/4/2017<p>
 
-<p>Codeigniter(2017). Disponível em: https://www.codeigniter.com/. Acesso em: 10/03/2017<p>
+<p>CodeIgniter(2017). Disponível em: https://www.codeigniter.com/. Acesso em: 10/03/2017<p>
 
 <p>Fiesp (2017) Federação das Industrias do Estado de São Paulo Disponível em: http://www.fiesp.com.br/noticias/pratica-esportiva-representa-19-do-pib-brasileiro-afirma-professor-da-fgv-durante-reuniao-da-comissao-da-cadeia-produtiva-do-desporto-da-fiesp/. Acesso em: 17/06/2017<p>
 
