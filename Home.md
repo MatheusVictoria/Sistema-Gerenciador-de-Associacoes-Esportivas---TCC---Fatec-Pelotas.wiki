@@ -17,7 +17,7 @@
 *********************************
 
 ## 1. Introdução
-<p> A prática de esportes está cada vez mais presente na vida da população brasileira, com isso a indústria esportiva está crescendo e junto com ela os clubes e as associações que tem como objetivo disponibilizar locais para esta pratica. </p>
+<p> A prática de esportes está cada vez mais presente na vida da população brasileira, com isso a indústria esportiva está crescendo e junto com ela os clubes e as associações que tem como objetivo disponibilizar locais para esta prática. </p>
 
 <p> Junto com o todo esse processo de desenvolvimento, as associações esportivas, muitas vezes, precisam de mais espaço, não somente para dar um maior conforto para seu público, como também trazer novas modalidades, o que é muito comum para poder atrair outros públicos. Junto a isso a expansão de território também acaba sendo importante. Por vezes é necessário ter mais de um centro de treinamento, na mesma cidade ou em outras, e nesse ponto começam as dificuldades com a organização de dados e as tomadas de decisões. </p>
 
@@ -36,13 +36,13 @@
 <p> A indústria esportiva tem tido um crescimento considerável nos últimos anos. O professor Istvan Karoly Kasnar, durante a reunião do Comitê da Cadeia Produtiva do Desporto, argumentou que "Prática esportiva representa 1,9% do Produto Interno Bruto (PIB) brasileiro" [FIESP 2013].</p>
 <p> No ano de 2015 o IBGE (Instituto Brasileiro de Geografia e Estatística) fez uma pesquisa e observou que 61,3 milhões de pessoas de 15 anos ou mais de idade praticavam algum tipo de esporte ou atividade físicas. </p>
 
-<p> Junto aos fatos que mostram o crescimento da pratica esportiva e seus derivados, as associações esportivas, foco deste trabalho, precisam não somente para acompanhar esse desenvolvimento, mas para ter um melhor atendimento a esta demanda, expandir seus espaços, como por vezes abrir filiais em outras cidades, trazendo a necessidade da utilização de sistemas de informação para poder organizar seus dados agilizando as tomadas de decisão. </p> 
+<p> Junto aos fatos que mostram o crescimento da prática esportiva e seus derivados, as associações esportivas, foco deste trabalho, precisam não somente para acompanhar esse desenvolvimento, mas para ter um melhor atendimento a esta demanda, expandir seus espaços, como por vezes abrir filiais em outras cidades, trazendo a necessidade da utilização de sistemas de informação para poder organizar seus dados agilizando as tomadas de decisão. </p> 
 
-### 3.1 Analise de Sistemas Similares
+### 3.1 Análise de Sistemas Similares
 <p> Para o desenvolvimento do sistema foram avaliados dois sistemas existentes no mercado.
-O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte das necessidades, ele é um sistema baseado em assinaturas. O cliente precisa criar uma conta e pagar uma mensalidade para utilizar o serviço. A desvantagem encontrada é que o aplicativo acaba sendo muito genérico, deixando seus módulos enrijecidos para poder atender todo o tipo de cliente. Em comparação ao DojoWeb, o SGAE, sistema aqui proposto, traz a vantagem de ser focado em um cliente especifico, podendo ser atualizado de acordo com as necessidades deste. </p>
+O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte das necessidades, ele é um sistema baseado em assinaturas. O cliente precisa criar uma conta e pagar uma mensalidade para utilizar o serviço. A desvantagem encontrada é que o aplicativo acaba sendo muito genérico, deixando seus módulos enrijecidos para poder atender todo o tipo de cliente. Em comparação ao DojoWeb, o SGAE, sistema aqui proposto, traz a vantagem de ser focado em um cliente específico, podendo ser atualizado de acordo com as necessidades deste. </p>
 
-<p> O segundo sistema analisado foi o IblackBelt. Assim como o primeiro ele também é um software web que trabalha através de assinaturas, tendo menos módulos que o DojoWeb, porém, ao fazer a assinatura, o sistema cria um site pré-definido permitindo ao cliente ter mais visibilidade na web. Em contrapartida, o site disponibilizado pelo SGAE é totalmente customizado para o cliente. </p>
+<p> O segundo sistema analisado foi o IblackBelt. Assim como o primeiro ele também é um software web que trabalha através de assinaturas, tendo menos módulos que o DojoWeb, porém, ao fazer a assinatura, o sistema cria um site pré-definido permitindo ao cliente ter mais visibilidade na web. Em contrapartida, o site disponibilizado pelo SGAE é customizado para o cliente. </p>
 
 ### 3.2 Objetivos
 
@@ -111,7 +111,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 ### 4.4 Diagrama ER
 <p> Na Figura 1 abaixo vemos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas. A seguir temos uma lista das principais tabelas com um resumo de seu funcionamento: </p>
  
-+ **Mensalidade** : armazena a data de vencimento, data de pagamento e o valor da mensalidade. Através dela serão gerados relatórios de andamento dos pagamentos.
++ **Mensalidade**: armazena a data de vencimento, data de pagamento e o valor da mensalidade. Através dela serão gerados relatórios de andamento dos pagamentos.
 + **Histórico de aula**: receberá um resumo da aula, gravando a data e a turma.
 + **Presença**: armazena o aluno, a turma e a data. O controle será feito pelo campo data, ou seja, sempre que houver um registro de data o sistema entenderá que o aluno esteve presente na aula.
 + **Histórico do aluno**: receberá uma breve descrição de alguma ocorrência, gravando o tipo de lesão.
@@ -120,33 +120,33 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 + **Tipo**: recebera os tipos de usuário do sistema.
 
 <p> As tabelas Patrocinador, Evento e Contato são exclusivas da área de visitantes (site), por isso não tem ligação com as tabelas que fazem parte do gerenciador. </p>
-  
+ 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/Bd_tcc.png)
-**Figura 1 - Diagrama ER**
+**Figura 1 – Diagrama ER**
 
 ### 4.5 Diagrama de Casos de Uso
 <p> A seguir temos o diagrama de casos de uso, Figura 5, onde pode-se identificar quatro atores. O aluno tem somente a função de registrar a sua presença através de um cartão contendo um QRCode específico. O professor poderá fazer o registro de histórico de aula, registro de ocorrência de um aluno, caso haja a necessidade, e também registrar a presença do aluno caso ele não tenha seu código ainda. O administrador fará uso dos módulos de cadastro de aluno, cadastro de professores, cadastro de modalidades, cadastro de centro de treinamentos e gerar relatórios. O gerente, por sua vez, realizará todas as funções do administrador e será o responsável por cadastrar novos usuários e novos tipos de usuários. </p>
 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/9f6d1a731797f414d089052dea092d16306169d8/diagrama%20de%20casos%20de%20uso.jpg)
 
-**Figura 2 - Diagrama de casos de uso**
+**Figura 2 – Diagrama de casos de uso**
 
 ### 4.6 Tecnologias Utilizadas
 
 **PHP**
- <p> Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP ( _Personal Home Page_ ) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo, Segundo [Niederauer 2013]. </p>
+ <p> Criado inicialmente como uma ferramenta de uso pessoal por Ramus Lerdorf, o PHP (_Personal Home Page_) era apenas um interpretador de formulários HTML, tornando-se hoje uma das linguagens de programação para Web mais utilizada do mundo, Segundo [Niederauer 2013]. </p>
  
  > <p> A quantidade, diversidade e qualidade de seus recursos, assim como a facilidade de utilização, foram os principais fatores que alavancaram seu uso em grande escala. </p>
- <p>Pode-se encontrar a documentação na pagina oficial do PHP (http://php.net/docs.php). </p>
+ <p>Pode-se encontrar a documentação na página oficial do PHP (http://php.net/docs.php). </p>
 
 **_Framework CodeIgniter_**
- <p> O CodeIgniter é um framework PHP open source, mantido no momento pelo British Columbia Institute of Technology, desenvolvido sobre a arquitetura MVC ( Model, View, Control ), Segundo [Antunes 2017]. </p>
+ <p> O CodeIgniter é um framework PHP open source, mantido no momento pelo British Columbia Institute of Technology, desenvolvido sobre a arquitetura MVC (Model, View, Control), Segundo [Antunes 2017]. </p>
 
  > <p> Com o CI, é possível desenvolver sites, APIs e sistemas das mais diversas complexidades, tudo de forma otimizada, organizada e rápida. Suas bibliotecas nativas facilitam ainda mais o processo de desenvolvimento, e ainda permitem ser estendidas para que o funcionamento se adapte à necessidade de cada projeto. </p>
  <p> Devido ao seu código ser aberto além da instituição responsável, existem muitas comunidades ao redor do mundo que dão suporte ao CI, o que proporciona uma melhor manutenção e eficiência, e facilitando a busca por informações junto com sua robusta documentação encontrada no site oficial do framework (https://codeigniter.com/user_guide). </p>  
 
 **_Framework Bootstrap_**
- <p> Este framework CSS ( Cascading Style Sheets ), criado por Mark Otto e Jacob Thornto, foi lançado no evento Twitter Hackweek que ocorreu na semana de 22 a 29 de outubro de 2011, Conforme [Silva 2015]. </p> 
+ <p> Este framework CSS (Cascading Style Sheets), criado por Mark Otto e Jacob Thornto, foi lançado no evento Twitter Hackweek que ocorreu na semana de 22 a 29 de outubro de 2011, Conforme [Silva 2015]. </p> 
 
  > <p>O Bootstrap é o mais popular framework JavaScript, HTML e CSS para desenvolvimento de sites e aplicações web responsivas e alinhadas com a filosofia mobile first. Torna o desenvolvimento front-end muito mais rápido e fácil. Indicado para desenvolvedores de todos os níveis de conhecimento, dispositivos de todos os tipos e projetos de todos os tamanhos. </p>
  <p> Mais informações sobre o Bootstrap podem ser encontradas em seu site oficial em inglês (http://getbootstrap.com/). </p>
@@ -168,17 +168,17 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 <p> Para exemplificar algumas das funcionalidades do sistema será apresentada a prototipagem das telas referentes a elas iniciando na Figura 2. Conforme vemos na Figura 2, temos o cadastro de centro de treinamento onde são colocadas as principais informações sobre cada local. </p>
 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_ct.jpg)
-**Figura 3 - Tela de cadastro de treinamento**
+**Figura 3 – Tela de cadastro de treinamento**
 
 <p> Na Figura 3 vemos a tela de graduações contendo uma tabela com a relação das graduações e um ícone que direciona para a tela de edição. </p>
 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/lista_grad.jpg)
-**Figura 4 - Tela de lista de graduações**
+**Figura 4 – Tela de lista de graduações**
 
 <p> Temos na Figura 4 o cadastro de usuários. Neste formulário poderão ser incluídos o nome e a senha para acesso ao sistema, o tipo de usuário que fará o controle de acesso, ou seja, é através dele que o sistema saberá com quais módulos o usuário poderá interagir, e o campo ativo que será responsável por verificar se o usuário está sendo ou não utilizado. </p>
 
 ![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_usuario.jpg)
-**Figura 5 - Tela de cadastro de usuários**
+**Figura 5 – Tela de cadastro de usuários**
 
 ### 4.8 Cronograma
 |                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
@@ -202,9 +202,9 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 | Escrever Artigo                                                  |     |     |     |     |     |     | X   | X   | X   |     |
 
 ##### Legenda
-+ X - A fazer
-+ R - Realizado
-+ A - Andamento
++ X – A fazer
++ R – Realizado
++ A – Andamento
 
 *********************************
 
@@ -216,10 +216,10 @@ A seguir temos a tabela contendo as considerações e status das ações tomadas
 |:---------:|:----------------------------------------------------:|:------------------------------------------------------------:|
 |  Ângelo   |              Tem treinamento específico?             | Não, é criado um tipo de treino de acordo com a turma no dia |
 |  Ângelo   |              RF010 - Onde está no banco?             | Feito                                                        |
-|   Ângelo  |         Mensalidade → como sei se está pago?         | Feito (adicionado data de vencimento)                        |
+|   Ângelo  |         Mensalidade → como sei se está pago? | Feito (adicionado data de vencimento)                        |
 |   Ângelo  |  Como vai controlar a entrada do aluno na academia?  | Implementar com QRCode                                       |
 |   Ângelo  |            Como controla o aluno inativo?            | Feito (adicionado campo na tabela aluno)                     |
-|   Ângelo  |       Como sei qual é o Professor de um aluno?       | Através da turma                                             |
+|   Ângelo  |       Como sei qual é o Professor de um aluno? | Através da turma                                             |
 |   Ângelo  |                 Quem treinou o aluno?                | Através do registro de aula                                  |
 |  Gladimir | Implementar registro de entrada de alunos com QRCode |                       Será implementado                      |
 | Gladimir  | Histórico da aula.                                   |                                                              |
@@ -249,6 +249,7 @@ A seguir temos a tabela contendo as considerações e status das ações tomadas
 <p>Republica Virtual (2017). Disponível em: http://www.republicavirtual.com.br/cep/index.php. Acesso em: 23/06/2017<p>
 
 <p>SILVA, Mauricio S.. Bootstrap 3.3.5 . Novatec 2015 <p>
+
 
 
 
