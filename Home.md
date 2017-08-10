@@ -46,7 +46,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 
 ### 3.2 Objetivos
 
-<p> Este projeto tem como objetivo geral desenvolver um sistema web que permita o gerenciamento e divulgação de eventos com intuito de auxiliar o controle de pagamentos dos alunos. </p>
+<p> Este projeto tem como objetivo geral desenvolver um sistema web que permita o gerenciamento e centralização das informações pertinentes da rotina da Associação Ippon Amigos do Judô (ASSIAJU) e uma área para a divulgação de eventos. </p>
 
 <p> Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários:
 
@@ -67,7 +67,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 *********************************
 
 ## 4. Projeto do Sistema
-<p> A proposta do projeto é desenvolver um sistema com o intuito de centralizar as informações pertinentes da rotina do cliente. </p>
+<p> A proposta do projeto é desenvolver um sistema com o intuito de centralizar as informações pertinentes da rotina do cliente e uma área para a divulgação de eventos. </p>
 
 ### 4.1 Levantamento de Requisitos
 <p> As técnicas usadas no levantamento de requisitos foram: </p>
