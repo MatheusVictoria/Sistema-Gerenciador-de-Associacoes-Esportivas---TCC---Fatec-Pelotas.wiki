@@ -167,17 +167,17 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 
 <p> Para exemplificar algumas das funcionalidades do sistema será apresentada a prototipagem das telas referentes a elas iniciando na Figura 3. Conforme à Figura 3, temos o cadastro de centro de treinamento onde são colocadas as principais informações sobre cada local. </p>
 
-![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_ct.jpg)
+![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/Cadastro_Ct.png)
 **Figura 3 – Tela de cadastro de treinamento**
 
 <p> Na Figura 4 vemos a tela de graduações contendo uma tabela com a relação das graduações e um ícone que direciona para a tela de edição. </p>
 
-![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/lista_grad.jpg)
+![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/Lista_gradua%C3%A7%C3%A3o.png)
 **Figura 4 – Tela de lista de graduações**
 
 <p> Temos na Figura 5 o cadastro de usuários. Neste formulário poderão ser incluídos o nome e a senha para acesso ao sistema, o tipo de usuário que fará o controle de acesso, ou seja, é através dele que o sistema saberá com quais módulos o usuário poderá interagir, e o campo ativo que será responsável por verificar se o usuário está sendo ou não utilizado. </p>
 
-![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/cad_usuario.jpg)
+![](https://raw.githubusercontent.com/MatheusVictoria/imagens/master/Cadastro_Usuario.png)
 **Figura 5 – Tela de cadastro de usuários**
 
 ### 4.8 Cronograma
