@@ -27,7 +27,7 @@
 
 ## 2. Motivação / Justificativa
 
-<p> Ciente de que nos dias atuais as associações esportivas, por vezes, possuem mais de um centro de treinamento, o que potencializa a dificuldade de reunir e organizar as informações referentes a estes centros, se pensou em desenvolver uma aplicação visando facilitar o acesso a estas informações de forma organizada e centralizada. </p>
+<p> Ciente de que nos dias atuais as associações esportivas, por vezes, possuem mais de um centro de treinamento, o que potencializa a dificuldade de reunir e organizar as informações referentes a estes centros, pensou-se em desenvolver uma aplicação visando facilitar o acesso a estas informações de forma organizada e centralizada. </p>
 
 *********************************
 
