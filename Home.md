@@ -19,7 +19,7 @@
 ## 1. Introdução
 <p> A prática de esportes está cada vez mais presente na vida da população brasileira, com isso a indústria esportiva está crescendo e junto com ela os clubes e as associações que tem como objetivo disponibilizar locais para esta prática. </p>
 
-<p> Junto com o todo esse processo de desenvolvimento, as associações esportivas, muitas vezes, precisam de mais espaço, não somente para dar um maior conforto para seu público, como também trazer novas modalidades, o que é muito comum para poder atrair outros públicos. Junto a isso a expansão de território também acaba sendo importante. Por vezes é necessário ter mais de um centro de treinamento, na mesma cidade ou em outras, e nesse ponto começam as dificuldades com a organização de dados e as tomadas de decisões. </p>
+<p> Junto com todo esse processo de desenvolvimento, as associações esportivas, muitas vezes, precisam de mais espaço, não somente para dar um maior conforto para seu público, como também trazer novas modalidades, o que é muito comum para poder atrair outros públicos. Junto a isso a expansão de território também acaba sendo importante. Por vezes é necessário ter mais de um centro de treinamento, na mesma cidade ou em outras, e nesse ponto começam as dificuldades com a organização de dados e as tomadas de decisões. </p>
 
 <p> Centralizar esses dados torna-se fundamental para a continuidade do crescimento dessas organizações. Um sistema de informação que possa organizar, centralizar e agilizar essas informações é de grande ajuda nessa nova fase. Por isso se tem como objetivo desenvolver um sistema web que alcance tais necessidades. </p>
 
@@ -27,7 +27,7 @@
 
 ## 2. Motivação / Justificativa
 
-<p> Ciente de que nos dias atuais as associações esportivas, por vezes, possuem mais de um centro de treinamento, o que potencializa a dificuldade de reunir e organizar as informações referentes a estes centros, pensou-se em desenvolver uma aplicação visando facilitar o acesso a estas informações de forma organizada e centralizada. </p>
+<p> Ciente de que nos dias atuais as associações esportivas, por vezes, possuem mais de um centro de treinamento, o que potencializa a dificuldade de reunir e organizar as informações referentes a estes centros, se pensou em desenvolver uma aplicação visando facilitar o acesso a estas informações de forma organizada e centralizada. </p>
 
 *********************************
 
@@ -143,7 +143,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
  <p> O CodeIgniter é um framework PHP open source, mantido no momento pelo British Columbia Institute of Technology, desenvolvido sobre a arquitetura MVC (Model, View, Control), Segundo [Antunes 2017]. </p>
 
  > <p> Com o CI, é possível desenvolver sites, APIs e sistemas das mais diversas complexidades, tudo de forma otimizada, organizada e rápida. Suas bibliotecas nativas facilitam ainda mais o processo de desenvolvimento, e ainda permitem ser estendidas para que o funcionamento se adapte à necessidade de cada projeto. </p>
- <p> Devido ao seu código ser aberto além da instituição responsável, existem muitas comunidades ao redor do mundo que dão suporte ao CI, o que proporciona uma melhor manutenção e eficiência, e facilitando a busca por informações junto com sua robusta documentação encontrada no site oficial do framework (https://codeigniter.com/user_guide). </p>  
+ <p> Devido ao seu código ser aberto além da instituição responsável, existem muitas comunidades ao redor do mundo que dão suporte ao CI, o que proporciona uma melhor manutenção e eficiência, e facilita a busca por informações junto com sua robusta documentação encontrada no site oficial do framework (https://codeigniter.com/user_guide). </p>  
 
 **_Framework Bootstrap_**
  <p> Este framework CSS (Cascading Style Sheets), criado por Mark Otto e Jacob Thornto, foi lançado no evento Twitter Hackweek que ocorreu na semana de 22 a 29 de outubro de 2011, Conforme [Silva 2015]. </p> 
