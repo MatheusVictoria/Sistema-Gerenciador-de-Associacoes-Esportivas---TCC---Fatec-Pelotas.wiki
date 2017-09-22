@@ -214,16 +214,16 @@ A seguir temos a tabela contendo as considerações e status das ações tomadas
 
 | Professor |                       Sugestões                      |                            Status                            |
 |:---------:|:----------------------------------------------------:|:------------------------------------------------------------:|
-|  Ângelo   |              Tem treinamento específico?             | Não, é criado um tipo de treino de acordo com a turma no dia |
-|  Ângelo   |              RF010 - Onde está no banco?             | Feito                                                        |
-|   Ângelo  |         Mensalidade → como sei se está pago? | Feito (adicionado data de vencimento)                        |
-|   Ângelo  |  Como vai controlar a entrada do aluno na academia?  | Implementar com QRCode                                       |
-|   Ângelo  |            Como controla o aluno inativo?            | Feito (adicionado campo na tabela aluno)                     |
-|   Ângelo  |       Como sei qual é o Professor de um aluno? | Através da turma                                             |
-|   Ângelo  |                 Quem treinou o aluno?                | Através do registro de aula                                  |
-|  Gladimir | Implementar registro de entrada de alunos com QRCode |                       Será implementado                      |
-| Gladimir  | Histórico da aula.                                   |                                                              |
-| Gladimir  | Tabela aluno => inserir campo: dataInativacao (date) |                                                              |  
+|  Edécio   |               Melhorar descrição do objetivo geral             | Ralizado |
+|  Edécio   |               Cuidados Gramaticais: Conforme vemos na Figura 2, temos...             | Realizado                                                        |
+|   Edécio  |         Cuidados Gramaticais: pratica, especifico, Analise, pagina, recebera, ocorrencia, Codigniter | Realizado                       |
+|   Edécio  |   Abreviaturas: primeiro uso descrever - CI (CodeIgniter), API...  | Realizado                                      |
+|   Edécio  |             Da Fig.1 pula para Fig. 5            | Realizado                     |
+|  Edécio   |       Cuidar tempo da apresentação | em processo de melhoria                                             |
+|   Gladimir  |                Corrigir o cabeçalho do relatório. "Lista de Centro de Trinamentos"                | Realizado                                  |
+|  Gladimir | Na tabela mensalidade renomear campo data para data pagamento|                       Realizado                      |
+| Gladimir  |  Criar campo valor pago                                   |                       Realizado                                       |
+| Gladimir  | Tabela aluno => inserir campo: dataInativacao (date) |              Realizado                                                |  
 
 *********************************
 
