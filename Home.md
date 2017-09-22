@@ -183,22 +183,22 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 ### 4.8 Cronograma
 |                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|:---:|
-| Aprofundar os conhecimentos sobre a linguagem de programação PHP | R  | R    | R   | A   | X   | X   |     |     |     |     |
-| Estudar o Framework CodeIgniter                                   | R   | R   | R   | A   | X   | X   | X   | X   |     |     |
-| Estudar o Framework Bootstrap                                    | R   | R   | R    | A    |     |     |     |     |     |     |
-| Estudar a API GoogleMaps                                         |     |     | A   | A   | X   | X   |     |     |     |     |
+| Aprofundar os conhecimentos sobre a linguagem de programação PHP | R  | R    | R   | R   | R   | R | R |   A  |     |     |
+| Estudar o Framework CodeIgniter                                   | R   | R   | R   | R   | R   |  R  | A   | X   |     |     |
+| Estudar o Framework Bootstrap                                    | R   | R   | R    | R    |     |     |     |     |     |     |
+| Estudar a API GoogleMaps                                         |     |     |   |    |    | R   |  R   |  A   |  X   |     |
 | Entender as necessidades do cliente                              | R   |     |     |     |     |     |     |     |     |     |
 | Levantar os requisitos funcionais e não funcionais               | R   | R   |     |     |     |     |     |     |     |     |
 | Desenvolver o diagrama ER                                        | R   | R   | R   |     |     |     |     |     |     |     |
-| Desenvolver o CRUD da área administrativa                        | R   | R   | A   |A   | X    |     |     |     |     |     |
-| Desenvolver o sistema de controle de frequência                  |     |     |     |    | X   |  X   |     |     |     |     |
-| Desenvolver sistema  de histórico de aula                        |     |     |     |    | X   |  X   |     |     |     |     |
-| Desenvolver área de histórico de alunos                          |     |     |     |    | X   | X    |     |     |     |     |
-| Desenvolver área de visitantes (site)                            |     |     |     |     |    | X   |  X   |     |     |     |
-| Desenvolver o sistema de geração de relatórios                   |     |     |     |     | X   | X   | X   |     |     |     |
-| Desenvolver o sistema de geração de gráficos                     |     |     |     |     | X   | X   | X   |     |     |     |
-| Desenvolver o sistema de controle de acesso dos usuários         |     |     |     |     |     | X   | X   | X   |     |     |
-| Escrever Relatório                                               |     |     | R   | A   |     |     |     |     |     |     |
+| Desenvolver o CRUD da área administrativa                        | R   | R   | R   |R   | R    |     |     |     |     |     |
+| Desenvolver o sistema de controle de frequência                  |     |     |     |    |    |  X   |     |     |     |     |
+| Desenvolver sistema  de histórico de aula                        |     |     |     |    | R   |  X   |     |     |     |     |
+| Desenvolver área de histórico de alunos                          |     |     |     |    | R   | X    |     |     |     |     |
+| Desenvolver área de visitantes (site)                            |     |     |     |     |    |    |  X   |  X   |     |     |
+| Desenvolver o sistema de geração de relatórios                   |     |     |     |     |    |    | X   |  X   |     |     |
+| Desenvolver o sistema de geração de gráficos                     |     |     |     |     |    |    | X   |  X   |     |     |
+| Desenvolver o sistema de controle de acesso dos usuários         |     |     |     |     |     |    |    | X   |  X   |     |
+| Escrever Relatório                                               |     |     | R   | R   |     |     |     |     |     |     |
 | Escrever Artigo                                                  |     |     |     |     |     |     | X   | X   | X   |     |
 
 ##### Legenda
