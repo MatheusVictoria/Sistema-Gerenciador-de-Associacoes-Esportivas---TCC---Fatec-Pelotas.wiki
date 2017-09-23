@@ -191,15 +191,16 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 | Levantar os requisitos funcionais e não funcionais               | R   | R   |     |     |     |     |     |     |     |     |
 | Desenvolver o diagrama ER                                        | R   | R   | R   |     |     |     |     |     |     |     |
 | Desenvolver o CRUD da área administrativa                        | R   | R   | R   |R   | R    |     |     |     |     |     |
-| Desenvolver o sistema de controle de frequência                  |     |     |     |    |    |     |  X   |  X   |     |     |
-| Desenvolver sistema  de histórico de aula                        |     |     |     |    |    |  R   |  X   |     |     |     |
-| Desenvolver área de histórico de alunos                          |     |     |     |    |    | R    |  X   |     |     |     |
+| Desenvolver o sistema de controle de frequência                  |     |     |     |    |    |     |     |  X   | X    |     |
+| Desenvolver sistema  de histórico de aula                        |     |     |     |    |    |  A   |  X   |     |     |     |
+| Desenvolver área de histórico de alunos                          |     |     |     |    |    | A    |  X   |     |     |     |
 | Desenvolver área de visitantes (site)                            |     |     |     |     |    |    |  X   |  X   |     |     |
 | Desenvolver o sistema de geração de relatórios                   |     |     |     |     |    |    | X   |  X   |     |     |
 | Desenvolver o sistema de geração de gráficos                     |     |     |     |     |    |    | X   |  X   |     |     |
 | Desenvolver o sistema de controle de acesso dos usuários         |     |     |     |     |     |    |    | X   |  X   |     |
+| Desenvolver o sistema de pagamento de mensalidade dos alunos         |     |     |     |     |     |    |    | X   |  X   |     |
 | Escrever Relatório                                               |     |     | R   | R   |     |     |     |     |     |     |
-| Escrever Artigo                                                  |     |     |     |     |     |     | X   | X   | X   |     |
+| Escrever Artigo                                                  |     |     |     |     |     |     | A   | X   | X   |     |
 
 ##### Legenda
 + X – A fazer
