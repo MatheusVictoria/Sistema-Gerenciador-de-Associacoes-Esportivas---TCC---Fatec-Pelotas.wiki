@@ -212,7 +212,7 @@ A seguir temos a tabela contendo as considerações e status das ações tomadas
 
 | Professor |                       Sugestões                      |                            Status                            |
 |:---------:|:----------------------------------------------------:|:------------------------------------------------------------:|
-|  Edécio   |               Melhorar descrição do objetivo geral             | Ralizado |
+|  Edécio   |               Melhorar descrição do objetivo geral             | Realizado |
 |  Edécio   |               Cuidados Gramaticais: Conforme vemos na Figura 2, temos...             | Realizado                                                        |
 |   Edécio  |         Cuidados Gramaticais: pratica, especifico, Analise, pagina, recebera, ocorrencia, Codigniter | Realizado                       |
 |   Edécio  |   Abreviaturas: primeiro uso descrever - CI (CodeIgniter), API...  | Realizado                                      |
