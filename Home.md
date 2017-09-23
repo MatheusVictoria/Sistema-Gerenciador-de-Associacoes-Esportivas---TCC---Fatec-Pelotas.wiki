@@ -1,9 +1,9 @@
 ![logosenac](http://187.7.106.14:7963/uploads/grupo-projeto-de-desenvolvimento/app_buylist/b26773d2e2/logosenac.jpg)
 
-## Integrantes do Projeto
+## Título
+#### SGAE - Sistema de Gerenciamento de Associações Esportivas
 
-#### Matheus Silva Victoria - matheussvictoria2@gmail.com
-
+##### Matheus Silva Victoria - matheussvictoria2@gmail.com
 
 *********************************
 
@@ -11,10 +11,7 @@
 #### Prof. Me. Gladimir Ceroni Catarino
 *********************************
 
-## Título
-#### Sistema de Gerenciamento de Associações Esportivas
 
-*********************************
 
 ## 1. Introdução
 <p> A prática de esportes está cada vez mais presente na vida da população brasileira, com isso a indústria esportiva está crescendo e junto com ela os clubes e as associações que tem como objetivo disponibilizar locais para esta prática. </p>
