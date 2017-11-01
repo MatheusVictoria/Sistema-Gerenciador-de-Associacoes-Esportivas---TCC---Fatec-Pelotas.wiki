@@ -92,7 +92,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 + **[RF 014] Permitir pesquisa com filtro por centro de treinamento**
 + [RF 015] Lançar o pagamento da mensalidade do aluno
 + [RF 016] Registrar eventos participados
-+ [RF 017] Lançar presença dos alunos
++ **[RF 017] Lançar presença dos alunos**
 + **[RF 018] Registrar histórico de aulas**
 + **[RF 019] Registrar histórico médico dos alunos**
 
