@@ -86,7 +86,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 + [RF 008] Gerar relatório de pagamento de alunos por professor
 + [RF 009] Gerar gráficos de pagamento por centro de treinamento
 + [RF 010] Gerar gráficos de pagamento mensal com todos os centros de treinamento
-+ **[RF 011] Listar alunos **
++ **[RF 011] Listar alunos**
 + [RF 012] Permitir pesquisas com filtro por pagamento
 + **[RF 013] Permitir pesquisa com filtro por graduação dos alunos**
 + **[RF 014] Permitir pesquisa com filtro por centro de treinamento**
