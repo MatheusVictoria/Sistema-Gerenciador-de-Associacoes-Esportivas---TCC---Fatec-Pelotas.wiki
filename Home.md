@@ -197,7 +197,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 | Desenvolver o sistema de controle de acesso dos usuários         |     |     |     |     |     |    |    |    |  X   |   X  |
 | Desenvolver o sistema de pagamento de mensalidade dos alunos         |     |     |     |     |     |    |    |    |  X   |  X   |
 | Escrever Relatório                                               |     |     | R   | R   |     |     |     |     |     |     |
-| Escrever Artigo                                                  |     |     |     |     |     |     | A   | A   | X   |   X  |
+| Escrever Artigo                                                  |     |     |     |     |     |     |    | A   | X   |   X  |
 
 ##### Legenda
 + X – A fazer
