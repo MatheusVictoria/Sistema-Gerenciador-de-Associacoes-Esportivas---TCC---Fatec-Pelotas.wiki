@@ -43,10 +43,10 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 
 ### 3.2 Objetivos
 
-####3.2.1 Objetivos Gerais
+#### 3.2.1 Objetivos Gerais
 <p> Este projeto tem como objetivo geral desenvolver um sistema web que permita o gerenciamento e centralização das informações pertinentes da rotina da Associação Ippon Amigos do Judô (ASSIAJU), e também o desenvolvimento de uma área para a divulgação de eventos. </p>
 
-####3.2.2 Objetivos Especificos 
+#### 3.2.2 Objetivos Especificos 
 <p> Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários:
 
 + Aprofundar os conhecimentos sobre a linguagem de programação PHP
