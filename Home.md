@@ -65,16 +65,6 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 
 *********************************
 
-## 3.3 Artigo
-
-<p>Abaixo encontra-se o link para o artigo referente ao projeto<p>
-
-https://www.overleaf.com/read/mtxckvmgbfvy
-
-*********************************
-
-
-
 ## 4. Projeto do Sistema
 <p> A proposta do projeto é desenvolver um sistema com o intuito de centralizar as informações pertinentes da rotina do cliente e uma área para a divulgação de eventos. </p>
 
@@ -193,7 +183,7 @@ https://www.overleaf.com/read/mtxckvmgbfvy
 |                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|:---:|
 | Aprofundar os conhecimentos sobre a linguagem de programação PHP | R  | R    | R   | R   | R   | R | R |   R  |     |     |
-| Estudar o Framework CodeIgniter                                   | R   | R   | R   | R   | R   |  R  | R   | X   |     |     |
+| Estudar o Framework CodeIgniter                                   | R   | R   | R   | R   | R   |  R  | R   | R   |     |     |
 | Estudar o Framework Bootstrap                                    | R   | R   | R    | R    |     |     |     |     |     |     |
 | Entender as necessidades do cliente                              | R   |     |     |     |     |     |     |     |     |     |
 | Levantar os requisitos funcionais e não funcionais               | R   | R   |     |     |     |     |     |     |     |     |
@@ -232,15 +222,20 @@ A seguir temos a tabela contendo as considerações e status das ações tomadas
 | Luzzardi  |  Reescrever a Motivação/Justificativa                                 |                       Durante o desenvolvimento artigo será melhorado a escrita sobre o assunto                                        |
 | Luzzardi  | Considerações da Banca: "Ralizado" |              Realizado                                                |  
 | Luzzardi  | Pequena correção nas referências |              Realizado                                                |  
-
 | Luzzardi  | Botão para trocar o Captcha? |              Em processo de desenvolvimento                                                |  
 
 
 
 *********************************
+## 6. Artigo
 
+<p>Abaixo encontra-se o link para o artigo referente ao projeto<p>
 
-## 6. Referências
+https://www.overleaf.com/read/mtxckvmgbfvy
+
+*********************************
+
+## 7. Referências
 
 <p>ANTUNES, Jonathan L. CodeIgniter Produtividade na criação de aplicações web PHP. Casa do Código 2017 <p>
 
