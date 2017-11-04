@@ -182,10 +182,9 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 ### 4.8 Cronograma
 |                                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 |------------------------------------------------------------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|:---:|
-| Aprofundar os conhecimentos sobre a linguagem de programação PHP | R  | R    | R   | R   | R   | R | R |   A  |     |     |
-| Estudar o Framework CodeIgniter                                   | R   | R   | R   | R   | R   |  R  | A   | X   |     |     |
+| Aprofundar os conhecimentos sobre a linguagem de programação PHP | R  | R    | R   | R   | R   | R | R |   R  |     |     |
+| Estudar o Framework CodeIgniter                                   | R   | R   | R   | R   | R   |  R  | R   | X   |     |     |
 | Estudar o Framework Bootstrap                                    | R   | R   | R    | R    |     |     |     |     |     |     |
-| Estudar a API GoogleMaps                                         |     |     |   |    |    | R   |  R   |  A   |  X   |     |
 | Entender as necessidades do cliente                              | R   |     |     |     |     |     |     |     |     |     |
 | Levantar os requisitos funcionais e não funcionais               | R   | R   |     |     |     |     |     |     |     |     |
 | Desenvolver o diagrama ER                                        | R   | R   | R   |     |     |     |     |     |     |     |
@@ -193,12 +192,12 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 | Desenvolver o sistema de controle de frequência                  |     |     |     |    |    |     |     |  R   | R    |     |
 | Desenvolver sistema  de histórico de aula                        |     |     |     |    |    |  R   |  R   |     |     |     |
 | Desenvolver área de histórico de alunos                          |     |     |     |    |    | R   |  R   |     |     |     |
-| Desenvolver o sistema de geração de relatórios                   |     |     |     |     |    |    |    |     | X    |     |
-| Desenvolver o sistema de geração de gráficos                     |     |     |     |     |    |    |    |     |  X   |     |
-| Desenvolver o sistema de controle de acesso dos usuários         |     |     |     |     |     |    |    |    |  X   |     |
-| Desenvolver o sistema de pagamento de mensalidade dos alunos         |     |     |     |     |     |    |    |    |  X   |     |
+| Desenvolver o sistema de geração de relatórios                   |     |     |     |     |    |    |    |     | X    |   X  |
+| Desenvolver o sistema de geração de gráficos                     |     |     |     |     |    |    |    |     |  X   |  X   |
+| Desenvolver o sistema de controle de acesso dos usuários         |     |     |     |     |     |    |    |    |  X   |   X  |
+| Desenvolver o sistema de pagamento de mensalidade dos alunos         |     |     |     |     |     |    |    |    |  X   |  X   |
 | Escrever Relatório                                               |     |     | R   | R   |     |     |     |     |     |     |
-| Escrever Artigo                                                  |     |     |     |     |     |     | A   | X   | X   |     |
+| Escrever Artigo                                                  |     |     |     |     |     |     | A   | A   | X   |   X  |
 
 ##### Legenda
 + X – A fazer
