@@ -43,8 +43,10 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 
 ### 3.2 Objetivos
 
+####3.2.1 Objetivos Gerais
 <p> Este projeto tem como objetivo geral desenvolver um sistema web que permita o gerenciamento e centralização das informações pertinentes da rotina da Associação Ippon Amigos do Judô (ASSIAJU), e também o desenvolvimento de uma área para a divulgação de eventos. </p>
 
+####3.2.2 Objetivos Especificos 
 <p> Para chegar ao resultado esperado, os seguintes objetivos específicos serão necessários:
 
 + Aprofundar os conhecimentos sobre a linguagem de programação PHP
@@ -91,7 +93,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 + **[RF 013] Permitir pesquisa com filtro por graduação dos alunos**
 + **[RF 014] Permitir pesquisa com filtro por centro de treinamento**
 + [RF 015] Lançar o pagamento da mensalidade do aluno
-+ [RF 016] Registrar eventos participados
++ **[RF 016] Registrar eventos participados**
 + **[RF 017] Lançar presença dos alunos**
 + **[RF 018] Registrar histórico de aulas**
 + **[RF 019] Registrar histórico médico dos alunos**
@@ -212,16 +214,20 @@ A seguir temos a tabela contendo as considerações e status das ações tomadas
 
 | Professor |                       Sugestões                      |                            Status                            |
 |:---------:|:----------------------------------------------------:|:------------------------------------------------------------:|
-|  Edécio   |               Melhorar descrição do objetivo geral             | Realizado |
-|  Edécio   |               Cuidados Gramaticais: Conforme vemos na Figura 2, temos...             | Realizado                                                        |
-|   Edécio  |         Cuidados Gramaticais: pratica, especifico, Analise, pagina, recebera, ocorrencia, Codigniter | Realizado                       |
-|   Edécio  |   Abreviaturas: primeiro uso descrever - CI (CodeIgniter), API...  | Realizado                                      |
-|   Edécio  |             Da Fig.1 pula para Fig. 5            | Realizado                     |
-|  Edécio   |       Cuidar tempo da apresentação | em processo de melhoria                                             |
-|   Gladimir  |                Corrigir o cabeçalho do relatório. "Lista de Centro de Trinamentos"                | Realizado                                  |
-|  Gladimir | Na tabela mensalidade renomear campo data para data pagamento|                       Realizado                      |
-| Gladimir  |  Criar campo valor pago                                   |                       Realizado                                       |
-| Gladimir  | Tabela aluno => inserir campo: dataInativacao (date) |              Realizado                                                |  
+|  Angelo   |                Melhorar README             | Será realizado até o final do projeto |
+|  Angelo   |                Colocar título do sistema na Wiki             | Realizado                                                        |
+|   Angelo  |   Não encontrei os sistemas similares  | Durante o desenvolvimento artigo será melhorado a escrita sobre o assunto                                      |
+|   Angelo  |             Motivação/Justificativa praticamente sem conteúdo            | Durante o desenvolvimento artigo será melhorado a escrita sobre o assunto                      |
+|  Luzzardi   |       Integrantes do Grupo? (Wiki) | Realizado                                             |
+|   Luzzardi  |                Separar Objetivo Geral dos Objetivos Específicos                | Durante o desenvolvimento artigo será melhorado a escrita sobre o assunto                                  |
+|  Luzzardi | Texto deve ser impessoal (Temos deve ser Tem-se, ...)|                As correções de escrita serão feitas durante o desenvolvimento do artigo                      |
+| Luzzardi  |  Reescrever a Motivação/Justificativa                                 |                       Durante o desenvolvimento artigo será melhorado a escrita sobre o assunto                                        |
+| Luzzardi  | Considerações da Banca: "Ralizado" |              Realizado                                                |  
+| Luzzardi  | Pequena correção nas referências |              Realizado                                                |  
+
+| Luzzardi  | Botão para trocar o Captcha? |              Em processo de desenvolvimento                                                |  
+
+
 
 *********************************
 
