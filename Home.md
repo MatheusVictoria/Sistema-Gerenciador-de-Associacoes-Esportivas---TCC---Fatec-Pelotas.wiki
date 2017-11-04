@@ -219,7 +219,7 @@ A seguir temos a tabela contendo as considerações e status das ações tomadas
 |   Angelo  |   Não encontrei os sistemas similares  | Durante o desenvolvimento artigo será melhorado a escrita sobre o assunto                                      |
 |   Angelo  |             Motivação/Justificativa praticamente sem conteúdo            | Durante o desenvolvimento artigo será melhorado a escrita sobre o assunto                      |
 |  Luzzardi   |       Integrantes do Grupo? (Wiki) | Realizado                                             |
-|   Luzzardi  |                Separar Objetivo Geral dos Objetivos Específicos                | Durante o desenvolvimento artigo será melhorado a escrita sobre o assunto                                  |
+|   Luzzardi  |                Separar Objetivo Geral dos Objetivos Específicos                | Realizado                                 |
 |  Luzzardi | Texto deve ser impessoal (Temos deve ser Tem-se, ...)|                As correções de escrita serão feitas durante o desenvolvimento do artigo                      |
 | Luzzardi  |  Reescrever a Motivação/Justificativa                                 |                       Durante o desenvolvimento artigo será melhorado a escrita sobre o assunto                                        |
 | Luzzardi  | Considerações da Banca: "Ralizado" |              Realizado                                                |  
