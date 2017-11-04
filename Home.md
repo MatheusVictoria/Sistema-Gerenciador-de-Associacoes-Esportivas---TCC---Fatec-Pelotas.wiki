@@ -192,10 +192,10 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 | Desenvolver o sistema de controle de frequência                  |     |     |     |    |    |     |     |  R   | R    |     |
 | Desenvolver sistema  de histórico de aula                        |     |     |     |    |    |  R   |  R   |     |     |     |
 | Desenvolver área de histórico de alunos                          |     |     |     |    |    | R   |  R   |     |     |     |
-| Desenvolver o sistema de geração de relatórios                   |     |     |     |     |    |    |    |     | X    |   X  |
+| Desenvolver o sistema de pagamento de mensalidade dos alunos                   |     |     |     |     |    |    |    |     | X    |   X  |
 | Desenvolver o sistema de geração de gráficos                     |     |     |     |     |    |    |    |     |  X   |  X   |
 | Desenvolver o sistema de controle de acesso dos usuários         |     |     |     |     |     |    |    |    |  X   |   X  |
-| Desenvolver o sistema de pagamento de mensalidade dos alunos         |     |     |     |     |     |    |    |    |  X   |  X   |
+| Desenvolver o sistema de geração de relatórios         |     |     |     |     |     |    |    |    |  X   |  X   |
 | Escrever Relatório                                               |     |     | R   | R   |     |     |     |     |     |     |
 | Escrever Artigo                                                  |     |     |     |     |     |     |    | A   | X   |   X  |
 
