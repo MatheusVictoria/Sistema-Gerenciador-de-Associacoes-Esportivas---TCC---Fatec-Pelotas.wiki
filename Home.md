@@ -65,6 +65,16 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 
 *********************************
 
+##3.3 Artigo
+
+<p>Abaixo encontra-se o link para o artigo referente ao projeto<p>
+
+https://www.overleaf.com/read/mtxckvmgbfvy
+
+*********************************
+
+
+
 ## 4. Projeto do Sistema
 <p> A proposta do projeto é desenvolver um sistema com o intuito de centralizar as informações pertinentes da rotina do cliente e uma área para a divulgação de eventos. </p>
 
