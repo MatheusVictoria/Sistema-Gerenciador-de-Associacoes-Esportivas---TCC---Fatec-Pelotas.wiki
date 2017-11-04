@@ -65,7 +65,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 
 *********************************
 
-##3.3 Artigo
+## 3.3 Artigo
 
 <p>Abaixo encontra-se o link para o artigo referente ao projeto<p>
 
