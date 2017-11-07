@@ -7,7 +7,7 @@
 
 *********************************
 
-## Orientador Informal
+## Orientador
 #### Prof. Me. Gladimir Ceroni Catarino
 *********************************
 
