@@ -105,7 +105,6 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 + [RNF 002] O sistema deve ser Web
 + [RNF 003] O sistema deve rodar na versão mais recente dos navegadores mais populares
 + [RNF 004] O sistema deve ter layout responsivo
-+ [RNF 005] O sistema deve permitir que as mensalidades sejam vistas somente pelos usuários autorizados de cada região.
 
 ### 4.4 Diagrama ER
 <p> Na Figura 1 abaixo vemos o diagrama Entidade Relacionamento (ER), do banco de dados. Ele é composto por vinte e três tabelas. A seguir temos uma lista das principais tabelas com um resumo de seu funcionamento: </p>
