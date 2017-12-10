@@ -83,20 +83,19 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 + **[RF 003] Cadastrar modalidade**
 + **[RF 004] Cadastrar usuários**
 + **[RF 005] Cadastrar tipo de usuários**
-+ [RF 006] Controlar o acesso dos usuários
-+ [RF 007] Gerar relatório de pagamento de todos os alunos
-+ [RF 008] Gerar relatório de pagamento de alunos por professor
-+ [RF 009] Gerar gráficos de pagamento por centro de treinamento
-+ [RF 010] Gerar gráficos de pagamento mensal com todos os centros de treinamento
-+ **[RF 011] Listar alunos**
-+ **[RF 012] Listar mensalidade em aberto**
-+ **[RF 013] Permitir pesquisa com filtro por graduação dos alunos**
-+ **[RF 014] Permitir pesquisa com filtro por centro de treinamento**
-+ **[RF 015] Lançar o pagamento da mensalidade do aluno**
-+ **[RF 016] Registrar eventos participados**
-+ **[RF 017] Lançar presença dos alunos**
-+ **[RF 018] Registrar histórico de aulas**
-+ **[RF 019] Registrar histórico médico dos alunos**
++ **[RF 006] Gerar relatório de pagamento de todos os alunos**
++ [RF 007] Gerar relatório de pagamento de alunos por professor
++ [RF 008] Gerar gráficos de pagamento por centro de treinamento
++ [RF 09] Gerar gráficos de pagamento mensal com todos os centros de treinamento
++ **[RF 010] Listar alunos**
++ **[RF 011] Listar mensalidade em aberto**
++ **[RF 012] Permitir pesquisa com filtro por graduação dos alunos**
++ **[RF 013] Permitir pesquisa com filtro por centro de treinamento**
++ **[RF 014] Lançar o pagamento da mensalidade do aluno**
++ **[RF 015] Registrar eventos participados**
++ **[RF 016] Lançar presença dos alunos**
++ **[RF 017] Registrar histórico de aulas**
++ **[RF 018] Registrar histórico médico dos alunos**
 
 ### 4.3 Requisitos não Funcionais
 <p> A seguir serão apresentados os requisitos não funcionais: </p>
