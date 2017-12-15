@@ -56,11 +56,9 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 + Entender as necessidades do cliente
 + Levantar os requisitos funcionais e não funcionais
 + Desenvolver o diagrama ER
-+ Desenvolver a área de visitantes (site)
 + Desenvolver a área administrativa
 + Desenvolver o sistema de geração de relatórios
 + Desenvolver o sistema de geração de gráficos
-+ Desenvolver o sistema de controle de acesso dos usuários
 </p>
 
 *********************************
@@ -86,7 +84,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 + **[RF 006] Gerar relatório de pagamento de todos os alunos**
 + **[RF 007] Gerar relatório de pagamento de alunos por professor**
 + **[RF 008] Gerar gráficos de pagamento por centro de treinamento**
-+ **[RF 09] Gerar gráficos de pagamento mensal com todos os centros de treinamento**
++ **[RF 009] Gerar gráficos de pagamento mensal com todos os centros de treinamento**
 + **[RF 010] Listar alunos**
 + **[RF 011] Listar mensalidade em aberto**
 + **[RF 012] Permitir pesquisa com filtro por graduação dos alunos**
