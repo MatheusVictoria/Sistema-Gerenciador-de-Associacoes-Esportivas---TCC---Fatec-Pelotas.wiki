@@ -201,28 +201,7 @@ O DojoWeb foi o primeiro software a ser analisado, apesar de suprir boa parte da
 
 *********************************
 
-## 5. Considerações da Banca Anterior
-
-A seguir temos a tabela contendo as considerações e status das ações tomadas.
-
-| Professor |                       Sugestões                      |                            Status                            |
-|:---------:|:----------------------------------------------------:|:------------------------------------------------------------:|
-|  Angelo   |                Melhorar README             | Será realizado até o final do projeto |
-|  Angelo   |                Colocar título do sistema na Wiki             | Realizado                                                        |
-|   Angelo  |   Não encontrei os sistemas similares  | Durante o desenvolvimento artigo será melhorado a escrita sobre o assunto                                      |
-|   Angelo  |             Motivação/Justificativa praticamente sem conteúdo            | Durante o desenvolvimento artigo será melhorado a escrita sobre o assunto                      |
-|  Luzzardi   |       Integrantes do Grupo? (Wiki) | Realizado                                             |
-|   Luzzardi  |                Separar Objetivo Geral dos Objetivos Específicos                | Realizado                                 |
-|  Luzzardi | Texto deve ser impessoal (Temos deve ser Tem-se, ...)|                As correções de escrita serão feitas durante o desenvolvimento do artigo                      |
-| Luzzardi  |  Reescrever a Motivação/Justificativa                                 |                       Durante o desenvolvimento artigo será melhorado a escrita sobre o assunto                                        |
-| Luzzardi  | Considerações da Banca: "Ralizado" |              Realizado                                                |  
-| Luzzardi  | Pequena correção nas referências |              Realizado                                                |  
-| Luzzardi  | Botão para trocar o Captcha? |              Em processo de desenvolvimento                                                |  
-
-
-
-*********************************
-## 6. Artigo
+## 5. Artigo
 
 <p>Abaixo encontra-se o link para o artigo referente ao projeto<p>
 
@@ -230,7 +209,7 @@ https://www.overleaf.com/read/mtxckvmgbfvy
 
 *********************************
 
-## 7. Referências
+## 6. Referências
 
 <p>ANTUNES, Jonathan L. CodeIgniter Produtividade na criação de aplicações web PHP. Casa do Código 2017 <p>
 
